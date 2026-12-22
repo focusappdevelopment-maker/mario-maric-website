@@ -914,12 +914,25 @@ code {
   font-size: 0.91rem;
 }
 
+.product-pills {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
 .pill-row {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
   margin-top: auto;
   padding-top: 8px;
+}
+
+.product-pills .pill-row {
+  margin-top: 0;
+  padding-top: 0;
 }
 
 .pill-row span {
@@ -931,6 +944,33 @@ code {
   background: var(--surface-soft);
   border: 1px solid var(--border);
   color: var(--ink-secondary);
+}
+
+.role-pills-group {
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.role-pills-label {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.pill-row-role span {
+  background: var(--slate-soft);
+  border-color: rgba(31, 78, 95, 0.24);
+  color: var(--slate);
+}
+
+[data-theme="dark"] .pill-row-role span {
+  border-color: rgba(106, 168, 189, 0.28);
 }
 
 /* ============================================================
