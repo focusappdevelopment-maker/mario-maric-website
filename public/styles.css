@@ -1971,6 +1971,10 @@ code {
 }
 
 @media (max-width: 680px) {
+  .header-copy-btn {
+    display: none;
+  }
+
   .human-mosaic,
   .product-grid,
   .delegation-strip,
