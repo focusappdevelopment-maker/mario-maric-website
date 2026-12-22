@@ -13,7 +13,7 @@ on:
 
 jobs:
   deploy_portfolio:
-    name: Deploy to Firebase Hosting (mario-maric)
+    name: Deploy to Firebase Hosting (mario-maric-com)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
