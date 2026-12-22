@@ -140,6 +140,7 @@ window.MM_I18N = {
     'prod.burR4': 'Procesi i način rada',
     'prod.burR5': 'Mentorstvo',
     'prod.burR6': 'Selektivno operativno',
+    'prod.burR7': 'KPI-jevi klijentskih PoC-ova',
 
     'prod.comMeta': 'Avijacija · Telco · Javni sektor',
     'prod.comTitle': 'iFlight, Husky & SRUUK rani zahtjevi',
