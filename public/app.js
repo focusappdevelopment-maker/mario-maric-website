@@ -96,12 +96,12 @@
         eyebrow: 'End-to-End Product profesionalac',
         heading: 'Jednako siguran u oblikovanju strategije s vodstvom i isporuci idućeg sprinta',
         description:
-          'S 15 godina u tehnologiji (10+ u Product Managementu) kroz startupe, scale-upe i enterprise sustave donosim potpuno end-to-end vlasništvo — od ideacije i discoveryja do skaliranja timova i pouzdane isporuke.',
+          'S 15 godina u tehnologiji (10+ u Product Managementu) u startupima, scale-upima i enterprise sustavima donosim potpunu end-to-end odgovornost — od ideacije i discoveryja do skaliranja timova i pouzdane isporuke.',
         highlights: [
-          '<strong>End-to-End vlasništvo:</strong> Povezivanje poslovne strategije s product isporukom.',
+          '<strong>End-to-End odgovornost:</strong> Povezivanje poslovne strategije s product isporukom.',
           '<strong>Skaliranje ljudi i timova:</strong> Razvio product organizaciju s 2 na 4 PM-a, Scrum Mastera i QA Leada te skalirao Torneo s 5–6 ljudi na 2 cross-functional tima (~20 ljudi na vrhuncu).',
-          '<strong>Proaktivnost i zatvaranje petlji:</strong> Aktivno usklađivanje i praćenje napretka kroz Engineering, QA, DevOps, Security, Compliance, Legal i HR — rano rješavanje prepreka kako ništa ne bi stajalo na mjestu.',
-          '<strong>Enterprise mjerilo i regulativa:</strong> Vodio bankarske proizvode za 20M+ korisnika na 4 kontinenta; praktična pismenost u GDPR-u, EU AI Actu i NIST standardima.',
+          '<strong>Proaktivnost i dovršavanje započetog:</strong> Aktivno usklađivanje i praćenje napretka kroz Engineering, QA, DevOps, Security, Compliance, Legal i HR — rano rješavanje prepreka kako ništa ne bi stajalo na mjestu.',
+          '<strong>Enterprise razina i regulativa:</strong> Vodio bankarske proizvode za 20M+ korisnika na 4 kontinenta; praktična pismenost u GDPR-u, EU AI Actu i NIST standardima.',
           '<strong>Praktični AI tokovi rada:</strong> Iskustvo u primjeni alata Claude, GitHub Copilot, Microsoft Copilot, Antigravity i Linear integracija za ubrzanje product discoveryja i isporuke.'
         ]
       },
@@ -113,32 +113,32 @@
         highlights: [
           '<strong>Vođenje ljudi i mentoriranje kroz organizaciju:</strong> Izravno vođenje Product Managera, Scrum Mastera i QA Team Leada — uz aktivno mentoriranje članova organizacije od 2016. gdje i kada je potrebno: od rada s inženjerima na prezentacijama, asertivnoj komunikaciji i nastupima pred klijentima i direktorima, preko projektnog i account managementa, do unaprjeđenja product vještina kolega.',
           '<strong>Skaliranje više timova:</strong> Skalirao Torneo u Sofascoreu s 5–6 na 10 ljudi i pokrenuo 2. tim (~20 ljudi na vrhuncu) — vodeći oba tima dok mentorirani 2. PM nije preuzeo samostalno vođenje.',
-          '<strong>Izvršna i Board razina:</strong> Redovito izvještavanje CPO-a, izvršnog vodstva i Uprave o viziji, roadmapu i poslovnim rezultatima.',
-          '<strong>Pragmatična primjena AI-a:</strong> Uvođenje AI-a u discovery i isporuku tamo gdje stvara stvarnu polugu, držeći ljudsku prosudbu u središtu.'
+          '<strong>Suradnja s Upravom i vodstvom:</strong> Redovito izvještavanje prema CPO-u, izvršnom vodstvu i Upravi o viziji, roadmapu i poslovnim rezultatima.',
+          '<strong>Pragmatična primjena AI-a:</strong> Uvođenje AI-a u discovery i isporuku tamo gdje donosi stvarnu vrijednost, držeći ljudsku prosudbu u središtu.'
         ]
       },
       pm: {
         eyebrow: 'Product Manager / Staff PM pogled',
         heading: 'Povezivanje stvarnih korisnika, poslovnih modela i inženjerske isporuke end-to-end',
         description:
-          'Dokazano vlasništvo kroz B2C scale-upe (Sofascore/Torneo), enterprise B2B (bankarska sigurnost, computer vision, telekomi) i 0 → 1 stvaranje proizvoda (App Protector SDK i Silea).',
+          'Dokazana odgovornost u B2C scale-upima (Sofascore/Torneo), enterprise B2B okruženjima (bankarska sigurnost, computer vision, telekomi) i 0 → 1 razvoju proizvoda (App Protector SDK i Silea).',
         highlights: [
           '<strong>Cijeli životni ciklus:</strong> Vodio ključnu bankarsku autentifikaciju (20M+ korisnika, 100+ banaka), s timom od nule izgradio App Protector SDK te samostalno stvorio Sileu 0 → 1.',
           '<strong>Bliskost korisnicima i tržištu:</strong> Razgovori s korisnicima, enterprise radionice, komercijalni PoC-ovi (Scanijina testna staza) i predavanja pred 200+ C-level lidera.',
           '<strong>Regulativa i komercijala:</strong> P&amp;L proizvoda, cjenovni modeli te praktično poznavanje GDPR-a, EU AI Act / Cloud Act dokumentacije i NIST standarda.',
-          '<strong>Praktična AI poluga:</strong> Claude + Linear tok zahtjeva, Copilot i Antigravity za PRD-ove, analize, QA/UAT i isporuku.'
+          '<strong>Praktična primjena AI-a:</strong> Claude + Linear tok zahtjeva, Copilot i Antigravity za PRD-ove, analize, QA/UAT i isporuku.'
         ]
       },
       po: {
         eyebrow: 'Product Owner / Senior PO pogled',
         heading: 'Jasan backlog, miran agilni ritam i pouzdana isporuka u produkciju',
         description:
-          'Duboko iskustvo vođenja cijelih product ekosustava end-to-end — od složenih rewriteova i otklanjanja prepreka za timove do mentoriranja kolega.',
+          'Duboko iskustvo vođenja cijelih product ekosustava end-to-end — od složenih tehničkih redizajna i otklanjanja prepreka za timove do mentoriranja kolega.',
         highlights: [
-          '<strong>Vlasništvo nad cijelim ekosustavom:</strong> Vođenje multidisciplinarnih timova (Design, UX, Backend, Mobile Flutter/iOS/Android, Web, QA).',
+          '<strong>Odgovornost za cijeli ekosustav:</strong> Vođenje multidisciplinarnih timova (Design, UX, Backend, Mobile Flutter/iOS/Android, Web, QA).',
           '<strong>Agilnost bez dogme:</strong> Scrum i Kanban u alatima Linear, Jira, YouTrack i GitLab — prilagođeno ljudima i fazi tima.',
           '<strong>Mentorstvo u productu i organizaciji:</strong> Mentoriranje kolega u productu od 2017. nadalje kroz pristup klijentima, discovery, isporuku i product management prakse — uz podršku inženjerima u prezentacijama i asertivnoj komunikaciji prema klijentima i vodstvu od 2016.',
-          '<strong>Isporuka u neizvjesnosti:</strong> Spremnost uskočiti gdje treba, zatvoriti petlje među odjelima i dovesti prioritetni posao do produkcije.'
+          '<strong>Isporuka u neizvjesnosti:</strong> Spremnost uskočiti gdje treba, povezati odjele i dovršiti započeto te dovesti prioritetni posao do produkcije.'
         ]
       }
     }
