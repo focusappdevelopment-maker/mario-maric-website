@@ -82,8 +82,10 @@ window.MM_I18N = {
     'prod.sxsR2': 'Trijaža zahtjeva za promjenama',
     'prod.sxsR3': 'Demo prezentacije i onboarding',
     'prod.sxsR4': 'Izvještavanje Uprave i interno',
-    'prod.sxsR5': 'P&L i financije',
+    'prod.sxsR5': 'P&L proizvoda i financije',
     'prod.sxsR6': 'Mentorstvo',
+    'prod.sxsR7': 'Puni životni ciklus (licenciranje i EOL)',
+    'prod.sxsR8': 'Produktna dokumentacija i release notes',
 
     'prod.apOrg': 'ASEE · 0 → 1 od nule',
     'prod.apLink': 'Stranica proizvoda ↗',
@@ -96,8 +98,10 @@ window.MM_I18N = {
     'prod.apR2': '0 → 1 i GTM prodajni lijevak',
     'prod.apR3': 'Pozivi s leadovima i konferencije',
     'prod.apR4': 'Suradnja s prodajom i pre-salesom',
-    'prod.apR5': 'P&L i prihodi',
+    'prod.apR5': 'P&L proizvoda i prihodi',
     'prod.apR6': 'Mentorstvo',
+    'prod.apR7': 'Puni životni ciklus (licenciranje i EOL)',
+    'prod.apR8': 'Produktna dokumentacija i release notes',
 
     'prod.torSub': '(ranije Editor by Sofascore)',
     'prod.torBody': 'Krenuo s timom od <strong>5–6 ljudi</strong>, narasli na 10 i pokrenuli drugi cross-functional tim — do <strong>~20 ljudi na vrhuncu</strong>. Vodio potpuni rewrite (<strong>velike promjene na backendu</strong>, <strong>role i permisije</strong>, Flutter i <strong>iOS</strong>, multisport administracija) za platformu koja je danas narasla na <strong>3.300+ amaterskih turnira u 178 zemalja</strong>.',
