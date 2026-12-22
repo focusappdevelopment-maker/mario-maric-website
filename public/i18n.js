@@ -70,7 +70,7 @@ window.MM_I18N = {
     // 02 / Products
     'prod.eyebrow': '02 / Portfelj proizvoda',
     'prod.title': 'Proizvodi koje sam vodio i isporučio',
-    'prod.subtitle': 'Kroz 15 godina radio sam na gotovo 30 proizvoda — neki nikad nisu stigli do produkcije ili su zaustavljeni u hodu iz tehničkih, financijskih ili strateških razloga. Proizvode uvijek stvaraju snažni timovi, nikad jedna osoba sama; ispod su oni najistaknutiji na kojima sam kao PM/PO vodio viziju, roadmap, budžet, resurse i usklađivanje dionika zajedno s izvrsnim inženjerskim, dizajnerskim i QA timovima.',
+    'prod.subtitle': 'Kroz 15 godina radio sam na gotovo 30 proizvoda — neki nikad nisu stigli do produkcije, a drugi su zaustavljeni u hodu iz tehničkih, financijskih ili strateških razloga. Vrhunski proizvodi uvijek su timski rad, nikad rezultat jedne osobe. Ispod su oni najistaknutiji na kojima sam vodio viziju, roadmap, budžet i usklađivanje uz izvrsne inženjerske, dizajnerske i QA timove.',
 
     'prod.sxsTitle': 'SxS Auth Server, IAM & Mobile Token SDK',
     'prod.sxsBody': 'Vodio zahtjeve za promjenama, daljnji razvoj funkcionalnosti i nove verzije zrelog bankarskog autentifikacijskog sustava s <strong>100+ implementacija na 4 kontinenta</strong> i <strong>20M+ krajnjih korisnika</strong> — povezanog s core banking sustavima za validaciju transakcija koje korisnici iniciraju prema banci uz <strong>stroge SLA uvjete</strong>.',
