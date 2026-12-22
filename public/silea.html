@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silea Personal Project — Built End-to-End by Mario Marić</title>
+  <meta name="description" content="How Mario Marić envisioned and built Silea from scratch using Antigravity — spanning a cross-platform mobile app, zero-retention EU AI engine, public website, and Zero-Trust Admin & Monitoring Portal." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-page="silea">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html#silea-project" class="brand" aria-label="Back to Mario Marić Portfolio">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Mario Marić</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html#silea-project" data-i18n="nav.back">← Back to Portfolio</a>
+        <a href="#origin" data-i18n="nav.origin">Origin Story</a>
+        <a href="#screens" data-i18n="nav.mobileApp">Mobile App</a>
+        <a href="#admin-portal" data-i18n="nav.adminPortal">Admin &amp; Monitoring</a>
+        <a href="#architecture" data-i18n="nav.architecture">Architecture</a>
+        <a href="resources.html" data-i18n="nav.resources">Resources</a>
+      </nav>
+
+      <div class="header-actions">
+        <select id="langSelect" class="lang-select" aria-label="Select language">
+          <option value="en">EN</option>
+          <option value="hr">HR</option>
+        </select>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button type="button" class="copy-chip header-copy-btn" data-copy-email="mmaricm@gmail.com" data-i18n="hero.copyEmail" title="Copy email address">
+          Copy Email
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="index.html#silea-project" data-i18n="nav.back">← Back to Portfolio</a>
+      <a href="#origin" data-i18n="nav.origin">Origin Story</a>
+      <a href="#screens" data-i18n="nav.mobileApp">Mobile App</a>
+      <a href="#admin-portal" data-i18n="nav.adminPortal">Admin &amp; Monitoring</a>
+      <a href="#architecture" data-i18n="nav.architecture">Architecture</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Personal Project Hero -->
+    <section class="case-hero section-cream">
+      <div class="container">
+        <a href="index.html#silea-project" class="back-link" data-i18n="sp.back">← Back to Mario Marić’s Portfolio</a>
+
+        <div class="case-hero-grid">
+          <div>
+            <div class="flagship-badges">
+              <span class="badge-accent" data-i18n="sp.b1">Personal Project · Built 0 → 1 Solo</span>
+              <span class="badge-mono" data-i18n="sp.b2">Live Closed Beta · EU Frankfurt</span>
+            </div>
+            <h1 class="hero-title" style="font-size: clamp(2.15rem, 4.2vw, 3.45rem);" data-i18n-html="sp.title">
+              Silea: from a real family problem to a <span class="serif-accent">live</span> end-to-end product.
+            </h1>
+            <p class="hero-lead" data-i18n-html="sp.lead">
+              Silea is a working product I envisioned and built from scratch entirely on my own using <strong>Antigravity</strong> for orchestration, development, and full AI assistance. Actively being considered for public release on the <strong>Google Play Store</strong>, it combines three connected components: a <strong>Mobile App</strong> (client-side core), a <strong>Public Website &amp; Guides Hub</strong>, and a <strong>Zero-Trust Admin &amp; Monitoring Portal</strong>.
+            </p>
+            <div class="hero-ctas">
+              <a href="https://silea-2014.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="sp.ctaSite">
+                Visit Live Website ↗
+              </a>
+              <a href="https://silea-2014.web.app/guides.html" target="_blank" rel="noopener noreferrer" class="btn btn-slate" data-i18n="sp.ctaGuides">
+                Video Guides Hub ↗
+              </a>
+              <a href="https://silea-2014-app.web.app/install.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="sp.ctaBeta">
+                Beta Install Hub ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="flagship-visual">
+            <img src="silea-assets/og-preview.png" alt="Silea product hero preview" />
+          </div>
+        </div>
+
+        <div class="case-meta-row">
+          <div class="fact-tile tile-accent">
+            <span class="fact-label" data-i18n="sp.m1L">1 · Mobile App Core</span>
+            <p class="fact-value">Flutter + Kotlin + Web</p>
+            <p class="fact-note" data-i18n="sp.m1N">Android native gatekeeper (&lt;14 MB RAM) &amp; iPhone Web App</p>
+          </div>
+          <div class="fact-tile">
+            <span class="fact-label" data-i18n="sp.m2L">2 · Public Site &amp; Guides</span>
+            <p class="fact-value" data-i18n="sp.m2V">Bilingual EN &amp; HR</p>
+            <p class="fact-note" data-i18n="sp.m2N">18-clip video guides hub, GDPR legal hub &amp; Beta Installer</p>
+          </div>
+          <div class="fact-tile tile-accent">
+            <span class="fact-label" data-i18n="sp.m3L">3 · Admin &amp; Monitoring</span>
+            <p class="fact-value" data-i18n="sp.m3V">Zero-Trust Ops Portal</p>
+            <p class="fact-note" data-i18n="sp.m3N">Error monitoring, GDPR tools, Unit Economics &amp; Auto-Backlog</p>
+          </div>
+          <div class="fact-tile">
+            <span class="fact-label" data-i18n="sp.m4L">Quality &amp; Release</span>
+            <p class="fact-value">UAT / QA · Pre-Prod &amp; Prod</p>
+            <p class="fact-note" data-i18n="sp.m4N">21 Frankfurt EU Cloud Functions · 0s raw message storage</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Origin Story -->
+    <section class="section section-paper" id="origin">
+      <div class="container">
+        <div class="human-grid">
+          <div>
+            <p class="eyebrow" data-i18n="sp.origEyebrow">01 / The Spark</p>
+            <h2 data-i18n="sp.origTitle">Two missed kindergarten payment deadlines</h2>
+            <p class="hero-lead" style="margin-bottom: 16px;" data-i18n="sp.origLead">
+              Silea didn’t start as an “AI idea.” It started at home with my wife and our kids.
+            </p>
+            <p data-i18n-html="sp.origP1">
+              Our child’s kindergarten WhatsApp group buzzed all day long. To protect her focus during work and family life, my wife did what almost every modern parent does: <strong>she muted the group</strong>. When she finally scrolled back up through dozens of unread messages, emojis, and side chats, two separate payment deadlines for kids’ shows had already passed.
+            </p>
+            <p data-i18n="sp.origP2">
+              That exposed a universal modern trade-off: leave noisy groups unmuted and lose your sanity, or mute them and miss the 2% of messages with real-world consequences (payment IBANs, pickup changes, urgent VIP notes).
+            </p>
+          </div>
+
+          <div class="cred-card" style="justify-content: center;">
+            <p class="eyebrow" data-i18n="sp.promEyebrow">The Dual Promise</p>
+            <h3 data-i18n-html="sp.promTitle">Named after Latin <em>sileo</em> — “to be still, quiet, and at peace”</h3>
+            <ul class="lens-highlights" style="margin-top: 10px;">
+              <li data-i18n-html="sp.promL1"><strong>Concrete Painkiller:</strong> Never miss a critical obligation, deadline, payment, or urgent VIP alert — even inside muted groups.</li>
+              <li data-i18n-html="sp.promL2"><strong>Emotional Reward:</strong> Reclaim calm mental space on your own schedule with concise, Reels-style daily briefings.</li>
+              <li data-i18n-html="sp.promL3"><strong>Privacy by Architecture:</strong> Raw personal chat messages are never persisted in any cloud database, and personal preference learning stays 100% on the user’s phone.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile App Screens Gallery -->
+    <section class="section section-cream" id="screens">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="sp.scrEyebrow">02 / Client-Side Core — Mobile Application</p>
+          <h2 data-i18n="sp.scrTitle">Inside the Silea mobile experience</h2>
+          <p class="section-subtitle" data-i18n="sp.scrSub">
+            Real screens from Silea’s bilingual (EN/HR) Flutter + native Kotlin mobile app, designed for calm, swipe-first daily clarity.
+          </p>
+        </div>
+
+        <div class="screenshot-gallery">
+          <figure class="shot-card">
+            <img src="silea-assets/g5_s1_digest_home_burst.png" alt="Silea calm digest-first home screen" loading="lazy" />
+            <figcaption data-i18n-html="sp.s1Cap">
+              <strong>Digest-First Home</strong>
+              Obligations, deadlines, and key takeaways distilled from noisy groups at your chosen time.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <img src="silea-assets/g3_s1_app_rule_vip.png" alt="Silea app rules and VIP breakthrough configuration" loading="lazy" />
+            <figcaption data-i18n-html="sp.s2Cap">
+              <strong>Per-Group Rules &amp; VIPs</strong>
+              Plain-language rules with VIP-over-group breakthrough so urgent people always reach you.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <img src="silea-assets/g6_s1_vertical_scroll.png" alt="Silea Reels-style vertical swipeable briefing cards" loading="lazy" />
+            <figcaption data-i18n-html="sp.s3Cap">
+              <strong>Reels-Style Briefings</strong>
+              Focused card-by-card swiping: swipe right to jump into the exact chat, swipe left to mark read.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <img src="silea-assets/g8_s2_gdpr_privacy.png" alt="Silea GDPR privacy and on-device vault controls" loading="lazy" />
+            <figcaption data-i18n-html="sp.s4Cap">
+              <strong>Transparent Privacy &amp; GDPR</strong>
+              On-device preference learning, zero cloud message storage, and clear EU AI Act attribution.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admin & Monitoring Portal Showcase -->
+    <section class="section section-paper" id="admin-portal">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="sp.admEyebrow">03 / Operations, Monitoring &amp; Automated PM Intelligence</p>
+          <h2 data-i18n="sp.admTitle">The Zero-Trust Admin &amp; Monitoring Portal</h2>
+          <p class="section-subtitle" data-i18n-html="sp.admSub">
+            Building a mobile app is only half the product. I designed a dedicated operations portal (<code>silea-admin.web.app</code>) for live system &amp; error-code monitoring, user &amp; GDPR compliance (including 1-click right to be forgotten and data export), unit economics, and <strong>bi-weekly automated Competitor &amp; OS/OEM Compatibility radars</strong> that automatically create structured backlog tickets ready for prioritization.
+          </p>
+        </div>
+
+        <!-- Visual Portal Previews -->
+        <div class="portal-previews">
+          <figure class="portal-frame" style="margin: 0;">
+            <div class="portal-chrome">
+              <span class="chrome-dots"><span></span><span></span><span></span></span>
+              <span>silea-admin.web.app · System Health &amp; Auto-Backlog</span>
+              <span>EU Frankfurt</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-kpis">
+                <div class="portal-kpi"><span>Cloud Functions</span><strong class="kpi-ok">21 / 21 Healthy</strong></div>
+                <div class="portal-kpi"><span>Raw Msg Storage</span><strong class="kpi-ok">0 Bytes</strong></div>
+                <div class="portal-kpi"><span>Auto-Radar Sync</span><strong class="kpi-sand">Bi-Weekly Active</strong></div>
+              </div>
+              <div class="portal-list">
+                <div class="portal-row">
+                  <span><strong>Live Error Telemetry</strong> · Real-time client &amp; function codes + instant email alerts</span>
+                  <span class="portal-pill">Active</span>
+                </div>
+                <div class="portal-row">
+                  <span><strong>Competitor Radar</strong> · Bi-weekly scan → auto-generated backlog proposals</span>
+                  <span class="portal-pill pill-sand">Ready to Prioritize</span>
+                </div>
+                <div class="portal-row">
+                  <span><strong>Top-10 Mobile OS/OEM Radar</strong> · Android/iOS background-policy watch → Kanban</span>
+                  <span class="portal-pill pill-sand">Auto-Ticketed</span>
+                </div>
+                <div class="portal-row">
+                  <span><strong>Master PRD ↔ Kanban Sync</strong> · Living traceability &amp; daily build effort ledger</span>
+                  <span class="portal-pill">Synced</span>
+                </div>
+              </div>
+            </div>
+            <figcaption class="portal-caption" data-i18n-html="sp.v1Cap">
+              <strong>View 1 — System Health, Live Error Codes &amp; Automated PM Radars:</strong> Automates recurring competitor &amp; OEM monitoring directly into prioritized-ready backlog tickets.
+            </figcaption>
+          </figure>
+
+          <figure class="portal-frame" style="margin: 0;">
+            <div class="portal-chrome">
+              <span class="chrome-dots"><span></span><span></span><span></span></span>
+              <span>silea-admin.web.app · Unit Economics &amp; GDPR Console</span>
+              <span>Zero-Trust</span>
+            </div>
+            <div class="portal-body">
+              <div class="portal-kpis">
+                <div class="portal-kpi"><span>Scale Simulator</span><strong class="kpi-sand">10 → 100K Users</strong></div>
+                <div class="portal-kpi"><span>GDPR Art. 17/20</span><strong class="kpi-ok">1-Click Ready</strong></div>
+                <div class="portal-kpi"><span>AI Spend Shield</span><strong class="kpi-ok">Hard-Capped</strong></div>
+              </div>
+              <div class="portal-list">
+                <div class="portal-row">
+                  <span><strong>Unit Economics Simulator</strong> · Free / Basic / Care margins vs. Gemini token cost</span>
+                  <span class="portal-pill pill-sand">Interactive</span>
+                </div>
+                <div class="portal-row">
+                  <span><strong>Closed-Beta Gatekeeper</strong> · Waitlist approval, 14-day trials &amp; Day-14 surveys</span>
+                  <span class="portal-pill">Automated</span>
+                </div>
+                <div class="portal-row">
+                  <span><strong>GDPR Right to Be Forgotten</strong> · Audited Art. 17 erasure &amp; Art. 20 data export</span>
+                  <span class="portal-pill pill-accent">Compliance</span>
+                </div>
+                <div class="portal-row">
+                  <span><strong>Releases Hub</strong> · Beta version tracking &amp; SHA-256 APK verification</span>
+                  <span class="portal-pill">Verified</span>
+                </div>
+              </div>
+            </div>
+            <figcaption class="portal-caption" data-i18n-html="sp.v2Cap">
+              <strong>View 2 — Unit Economics, User Operations &amp; GDPR Suite:</strong> Full commercial modeling, beta cohort lifecycle, and audited European privacy compliance in one portal.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="admin-modules-grid">
+          <article class="admin-mod mod-accent">
+            <h4>System Health &amp; Error Codes</h4>
+            <p>Real-time monitoring of cloud functions, service health, and live user/system error logs with instant email alerting.</p>
+          </article>
+
+          <article class="admin-mod">
+            <h4>Unit Economics Simulator</h4>
+            <p>Interactive <code>10 → 100,000</code> user financial modeler testing tier pricing against Gemini token costs and break-even thresholds.</p>
+          </article>
+
+          <article class="admin-mod mod-accent">
+            <h4>Usage &amp; Token Telemetry</h4>
+            <p>Cohort-level visibility into active sources, digest volume, and AI token consumption — without ever inspecting private messages.</p>
+          </article>
+
+          <article class="admin-mod">
+            <h4>User Ops &amp; GDPR Suite</h4>
+            <p>Waitlist approvals, automated 14-day trials, Day-14 surveys, and 1-click GDPR Art. 17 (right to be forgotten) &amp; Art. 20 export tools.</p>
+          </article>
+
+          <article class="admin-mod">
+            <h4>Kanban &amp; Master PRD Sync</h4>
+            <p>Living Kanban board synchronized directly with the Master PRD and traceability matrix so roadmap, scope, and shipped state stay aligned.</p>
+          </article>
+
+          <article class="admin-mod mod-accent">
+            <h4>Automated Competitor &amp; OEM Radars</h4>
+            <p>Bi-weekly automated scans of competitors and Top-10 Mobile OS/OEM policies that automatically create backlog tickets ready for prioritization.</p>
+          </article>
+
+          <article class="admin-mod">
+            <h4>Build Effort &amp; Cost Ledger</h4>
+            <p>Automated daily ledger tracking engineering build effort and cloud spend discipline from day one.</p>
+          </article>
+
+          <article class="admin-mod mod-accent">
+            <h4>Releases Hub &amp; UAT / Pre-Prod</h4>
+            <p>Closed-beta release management, SHA-256 APK verification, UAT/QA pipelines, and pre-prod vs. prod environment governance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Layer Architecture Band -->
+    <section class="section section-midnight" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow eyebrow-sand" data-i18n="sp.archEyebrow">04 / End-to-End System Architecture</p>
+          <h2 data-i18n="sp.archTitle">Five layers built for privacy, resilience &amp; cost control</h2>
+          <p class="section-subtitle" style="color: #c2ccd9;" data-i18n="sp.archSub">
+            Every product decision — from native Kotlin memory footprint to Frankfurt-only EU Vertex AI and hard cloud spend caps — was designed deliberately as one cohesive system.
+          </p>
+        </div>
+
+        <div class="arch-layers">
+          <div class="arch-layer layer-accent">
+            <span class="arch-layer-label">Layer 1 · Client &amp; Local Vault</span>
+            <p><strong>Flutter Calm UI + Pure-Kotlin Android Gatekeeper</strong> (~3ms, &lt;14 MB RAM, 2FA OTP safe-skip) backed by an on-device Hardware Keystore <strong>AES-256-GCM Vault</strong> (held queue, VIPs, local 👍/👎 weights), paired with an iOS Home-Screen Web App.</p>
+          </div>
+          <div class="arch-layer">
+            <span class="arch-layer-label">Layer 2 · Web, Guides &amp; Ops</span>
+            <p><strong>Public Bilingual Website</strong> (<code>silea-2014.web.app</code>), an <strong>18-clip neural-voiceover Video Guides Hub</strong>, smart APK/iOS Beta Installer with SHA-256 verification, and the <strong>Zero-Trust Operations &amp; Compliance Portal</strong>.</p>
+          </div>
+          <div class="arch-layer layer-accent">
+            <span class="arch-layer-label">Layer 3 · Zero-Trust Edge</span>
+            <p><strong>Firebase Anycast CDN + OWASP A+ CSP/HSTS Headers</strong>, Firebase Auth (Google/Apple + Super-Admin claim &amp; 12h step-up), sliding-window rate limiters, SSRF guards, and denial-of-wallet protections.</p>
+          </div>
+          <div class="arch-layer">
+            <span class="arch-layer-label">Layer 4 · Volatile EU AI RAM</span>
+            <p><strong>21 Gen 2 Cloud Functions in Frankfurt (<code>europe-west3</code>)</strong> running stateless Gemini synthesis via EU Vertex AI + deterministic extractive fallback strictly in volatile RAM — <strong>0 seconds of raw chat storage</strong>.</p>
+          </div>
+          <div class="arch-layer layer-accent">
+            <span class="arch-layer-label">Layer 5 · Minimal EU Storage</span>
+            <p><strong>Cloud Firestore (<code>eur3</code> Frankfurt)</strong> storing only minimal operational metadata with 30-day auto-purge, hard privacy rules blocking raw message collections, and 7-day Point-in-Time Recovery.</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 36px;">
+          <a href="index.html#silea-project" class="btn btn-outline-light" data-i18n="sp.back">← Back to Mario Marić’s Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Mario Marić · <span data-i18n="footer.silea">Silea Personal Project</span></p>
+      <div class="footer-links">
+        <a href="index.html#silea-project" data-i18n="nav.back">← Back to Portfolio</a>
+        <a href="resources.html" data-i18n="nav.resources">Resources</a>
+        <a href="https://silea-2014.web.app" target="_blank" rel="noopener noreferrer">Silea Live Site</a>
+        <a href="https://www.linkedin.com/in/mario-mari%C4%87-productcv" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quiet Sticky Right-Side Contact Widget -->
+  <div class="sticky-contact">
+    <div class="sticky-contact-popover" id="stickyContactPopover" hidden>
+      <p class="popover-title" data-i18n="sticky.title">Get in touch</p>
+      <p class="popover-sub" data-i18n="sticky.subSilea">Happy to walk through Silea or discuss Product Roles</p>
+      <a href="mailto:mmaricm@gmail.com?subject=Silea%20%26%20Product%20Opportunity" class="popover-link">
+        <span data-i18n="sticky.email">Email mmaricm@gmail.com</span>
+        <span>↗</span>
+      </a>
+      <button type="button" class="popover-link" data-copy-email="mmaricm@gmail.com">
+        <span data-i18n="sticky.copy">Copy Email Address</span>
+        <span>⧉</span>
+      </button>
+      <a href="https://www.linkedin.com/in/mario-mari%C4%87-productcv" target="_blank" rel="noopener noreferrer" class="popover-link">
+        <span data-i18n="sticky.linkedin">Connect on LinkedIn</span>
+        <span>↗</span>
+      </a>
+    </div>
+    <button type="button" class="sticky-contact-btn" id="stickyContactBtn" aria-expanded="false" aria-controls="stickyContactPopover">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span data-i18n="sticky.btn">Get in Touch</span>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="i18n.js?v=4"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>

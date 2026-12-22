@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "silea-2014"
+  },
+  "targets": {
+    "silea-2014": {
+      "hosting": {
+        "portfolio": [
+          "mario-maric"
+        ]
+      }
+    }
+  }
+}
