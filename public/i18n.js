@@ -407,7 +407,7 @@ window.MM_I18N = {
     'res.t5Body': 'Predavanje na konferenciji F2 Fintech o tome kako računalni vid i analiza lica otvaraju nove mogućnosti autentifikacije i korisničkog iskustva u financijama.',
     'res.t6Title': 'Javantura v3 — Husky: alat za pronalaženje vrijednosti u podacima',
     'res.t6Body': 'Snimljeno zajedničko predavanje s Mladenom Marovićem o Combisovoj Big Data platformi Husky za vizualizaciju anonimiziranih telekom i financijskih podataka.',
-    'res.t7Title': 'ProductWorld 2023 — End-to-End Product Management',
+    'res.t7Title': 'ProductWorld 2023 — Što čini dobrog Product Managera?',
     'res.t7Body': 'Predavanje na europskoj konferenciji Product Managementa u Opatiji (travanj 2023.) o povezivanju internih i eksternih točaka — od početne ideje i potreba klijenata do produkcije i zdravog životnog ciklusa proizvoda.',
     'res.t8Title': 'JUMP IT Forum — Panelist',
     'res.t8Body': 'Sudjelovanje kao panelist na zagrebačkom JUMP IT Forumu na više izdanja (2017./2018. i 2022.), s fokusom na ICT trendove, digitalnu transformaciju, razvoj poslovanja i strategiju sigurnosnih proizvoda.',
