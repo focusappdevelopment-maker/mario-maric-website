@@ -104,7 +104,7 @@ window.MM_I18N = {
     'prod.apR8': 'Dokumentacija proizvoda i release notes',
 
     'prod.torSub': '(ranije Editor by Sofascore)',
-    'prod.torBody': 'Krenuo s timom od <strong>5–6 ljudi</strong>, narasli na 10 i pokrenuli drugi cross-functional tim — do <strong>~20 ljudi na vrhuncu</strong>. Vodio potpunu novu izgradnju (<strong>velike promjene na backendu</strong>, <strong>role i permisije</strong>, Flutter i <strong>iOS</strong>, multisport administracija) za platformu koja je danas narasla na <strong>3.300+ amaterskih turnira u 178 zemalja</strong>.',
+    'prod.torBody': 'Krenuo s timom od <strong>5–6 ljudi</strong>, narasli na 10 i pokrenuli drugi cross-functional tim — do <strong>~20 ljudi na vrhuncu</strong>. Vodio potpunu ponovnu izgradnju proizvoda (<strong>velike promjene na backendu</strong>, <strong>role i permisije</strong>, Flutter i <strong>iOS</strong>, multisport administracija) koji je danas narastao na <strong>3.300+ amaterskih turnira u 178 zemalja</strong>.',
     'prod.torP1': 'Skalirano 5–6 → ~20 ljudi',
     'prod.torP2': '3.300+ turnira · 178 zemalja',
     'prod.torP3': 'Flutter & iOS',

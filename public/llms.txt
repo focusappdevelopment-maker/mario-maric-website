@@ -1,0 +1,50 @@
+# Mario Marić — End-to-End Product Professional
+
+> Structured candidate profile for human recruiters, search engines, and AI recruiting agents.
+
+## Summary
+- **Name:** Mario Marić (Mario Maric)
+- **Location:** Zagreb, Croatia (EU; fluent in Croatian and English)
+- **Experience:** 15 years in technology overall, 10+ years dedicated to Product Management
+- **Environments:** Startups, Scale-ups, and Enterprises
+- **Open to Roles:** Product Director, Group PM, Staff PM, Senior Product Manager, Product Manager, Senior Product Owner, Product Owner
+- **Email:** mmaricm@gmail.com
+- **Website:** https://mario-maric.com/
+- **LinkedIn:** https://www.linkedin.com/in/mario-mari%C4%87-productcv
+- **Downloadable CV (PDF):** https://mario-maric.com/Mario-Maric-CV.pdf
+- **Verified Resources, Talks & Recommendations:** https://mario-maric.com/resources.html
+- **Solo 0→1 AI Product Case Study (Silea):** https://mario-maric.com/silea.html
+
+## Core Strengths & Impact
+- **Enterprise Banking Scale:** Led ongoing evolution, change-request triage, P&L, licensing/EOL, and releases for ASEE's SxS Authentication Server across 100+ bank implementations on 4 continents serving 20M+ end users under strict SLAs.
+- **0→1 Product Creation (Enterprise & Solo AI):** Built ASEE's App Protector SDK (mobile RASP security) from scratch alongside engineering; envisioned and built Silea (full-stack EU AI mobile app + Zero-Trust Admin Portal) solo from 0→1 using Antigravity.
+- **Team & Org Scaling:** Grew Burai's product org from 2 to 4 PMs plus Scrum Master and QA Team Lead; scaled Sofascore's Torneo from 5–6 people to 2 cross-functional squads (~20 people at peak) for a platform that has grown to 3,300+ amateur tournaments across 178 countries.
+- **Compliance & Technical Literacy:** Hands-on familiarity with GDPR, EU AI Act / Cloud Act, mobile security (RASP), core-banking authentication, and NIST face-recognition evaluation processes.
+- **Modern AI Product Workflows:** Hands-on with Claude, Linear integrations, GitHub Copilot, Microsoft Copilot, Antigravity, Jira, YouTrack, GitLab, Figma, Scrum, and Kanban.
+
+## Career Timeline
+1. **Director of Product Management (previously Product Owner)** — Burai (Startup, Zagreb) · Feb 2025 – Present
+   - AI workplace productivity platform integrating with Google Workspace and Microsoft (email task extraction, meeting notetaker, unified task/project tracking).
+   - Focus: People Management, Hiring, Strategy ↔ Operations, Cross-Division & C-Level alignment, Processes & Ways of Working, Client PoC KPIs, Mentoring, Hands-on Feature Specs (as needed).
+2. **Senior Product Owner — Torneo (formerly Editor by Sofascore)** — Sofascore (Scale-up, Zagreb) · Apr 2023 – Mar 2025
+   - Scaled team from 5–6 to ~20 people across 2 squads; led full backend overhaul, roles & permissions, Flutter & iOS expansion, and multisport administration.
+3. **Product Manager — SxS Auth Server, App Protector SDK, IAM & Mobile Token SDK** — Asseco South Eastern Europe / ASEE (Enterprise, Zagreb) · Mar 2020 – Apr 2023
+   - Owned mature flagship banking auth (20M+ users, 100+ banks, 4 continents) and built App Protector RASP SDK from scratch; owned full product lifecycle (licensing, EOL), documentation, P&L, and GTM pipeline.
+4. **Product Owner & Business Development Manager** — Visage Technologies AB (Deep Tech / Computer Vision, Zagreb) · Feb 2018 – Mar 2020
+   - Managed Face Tracking, Face Analysis, and Face Recognition SDKs; delivered commercial Scania + Basler PoC tested live on Scania's Södertälje test track; invited vendor pitch for Intel Project Athena (2019); NIST evaluation process & documentation.
+5. **Business Consultant & Product Role / Business Development Manager** — Combis d.o.o. (Enterprise, Zagreb) · Nov 2015 – Feb 2018
+   - iFlight aviation FRMS/SMS (OPS IATA Copenhagen 2016, American Airlines, Rolls-Royce discussions), Husky telco Big Data visualization, early requirements stage for SRUUK national emergency SMS with Croatian Telecom.
+6. **Product Owner & Key Account Manager** — CS Computer Systems (Enterprise, Zagreb) · Oct 2014 – Nov 2015
+   - OTT solutions for A1 / Telekom Austria Group; TV Connect (London), IBC (Amsterdam).
+7. **Business Development Manager** — Infobip (Global Scale-up, Zagreb & Dar es Salaam, Tanzania) · Jul 2013 – Oct 2014
+   - Spent 3 months on the ground setting up a local office in Dar es Salaam for airtime & bulk SMS solutions.
+
+## Education & Languages
+- **Education:** Master's Degree in Economics (Trade & Commerce), University of Zagreb (2006–2010)
+- **Languages:** Croatian (Native), English (Full Professional)
+
+## Verified Publications, Talks & Recommendations
+- *Visions for Europe* (EUTECH, Q3 2022, pp. 36–39): https://mario-maric.com/Visions-for-Europe-Q3-2022-Mario-Maric.pdf
+- ProductWorld 2023 (Opatija) — *What makes a good Product Manager?*: https://www.productworld.eu/2023/index.html#headingTwelve2
+- JUMP IT Forum 2022 (Zagreb) — *Product vs. Project Management* Panelist: https://www.jumpitforum.com/2022/index.html#day1_auditorium1_timeline
+- 5 public/verified recommendations (including CPO Tony Beretini and Director of Product Design Domagoj Cerovečki): https://mario-maric.com/resources.html#recommendations
