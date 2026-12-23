@@ -45,6 +45,7 @@
 
 ## Verified Publications, Talks & Recommendations
 - *Visions for Europe* (EUTECH, Q3 2022, pp. 36–39): https://mario-maric.com/Visions-for-Europe-Q3-2022-Mario-Maric.pdf
-- ProductWorld 2023 (Opatija) — *What makes a good Product Manager?*: https://www.productworld.eu/2023/index.html#headingTwelve2
-- JUMP IT Forum 2022 (Zagreb) — *Product vs. Project Management* Panelist: https://www.jumpitforum.com/2022/index.html#day1_auditorium1_timeline
+- ProductWorld 2023 (Opatija) — *What makes a good Product Manager?* (YouTube recording): https://www.youtube.com/watch?v=yrPVk0bwuXc&t=2355s
+- ProductWorld 2023 (Opatija) — *Product Marketing Panel* with Google & Ericsson Nikola Tesla (YouTube recording): https://www.youtube.com/watch?v=7BSRTJGmfQo&t=1704s
+- JUMP IT Forum 2022 (Zagreb) — *Product vs. Project Management* Panel (YouTube recording): https://www.youtube.com/watch?v=L8CgXxTRp4E&t=7105s
 - 5 public/verified recommendations (including CPO Tony Beretini and Director of Product Design Domagoj Cerovečki): https://mario-maric.com/resources.html#recommendations

@@ -892,6 +892,23 @@ code {
   color: #fff;
 }
 
+.product-link-secondary {
+  color: var(--slate);
+  background: var(--slate-soft);
+}
+
+.product-link-secondary:hover {
+  background: var(--slate);
+  color: #fff;
+}
+
+.card-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
 .product-meta-tag {
   font-family: var(--font-mono);
   font-size: 0.71rem;
