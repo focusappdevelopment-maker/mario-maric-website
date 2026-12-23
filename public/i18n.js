@@ -174,7 +174,7 @@ window.MM_I18N = {
     // 04 / Clients
     'clients.eyebrow': '04 / Portfelj klijenata i partnera',
     'clients.title': 'Globalni brendovi i regionalni lideri s kojima sam radio',
-    'clients.subtitle': 'Kroz komercijalne PoC projekte, enterprise implementacije, radionice, razgovore na izvršnoj razini i međunarodne delegacije u automobilskoj, bankarskoj, zrakoplovnoj, pomorskoj, maloprodajnoj, medijskoj i telco industriji.',
+    'clients.subtitle': 'Odabir najistaknutijih brendova iz komercijalnih PoC projekata, enterprise implementacija, radionica i razgovora na izvršnoj razini u automobilskoj, bankarskoj, zrakoplovnoj, pomorskoj, maloprodajnoj, medijskoj i telco industriji — uz stotine dodatnih regionalnih tvrtki, poduzetnika i potencijalnih klijenata s kojima sam razgovarao kroz međunarodne sajmove i prodajne procese.',
     'clients.s1': 'Automobilska · Face Tracking PoC',
     'clients.s2': 'Automobilska · Face Tracking & Recognition PoC',
     'clients.s3': 'Automobilska · Face Tracking PoC (Testna staza)',
@@ -197,7 +197,7 @@ window.MM_I18N = {
     'clients.f1Tag': 'Izdvojeno s terena · Södertälje, Švedska',
     'clients.f1Body': 'Isporučen <strong>komercijalni PoC</strong> sa <strong>Scanijom i Baslerom</strong> za praćenje umora i pozornosti vozača u kabini — otišao s inženjerom u sjedište Scanije i osobno vozio <strong>dva kamiona i autobus na Scanijinoj testnoj stazi</strong> za validaciju uživo.',
     'clients.f2Tag': 'Izdvojeno s terena · Dar es Salaam, Tanzanija',
-    'clients.f2Body': 'Proveo <strong>3 mjeseca na terenu</strong> postavljajući lokalni ured i razgovarajući s lokalnim brendovima i poduzetnicima o rješenjima za <strong>airtime i bulk SMS</strong> — gdje su me izravni razgovori s klijentima uvjerili da su stvarne povratne informacije korisnika jedan od najvažnijih dijelova svakog product putovanja.',
+    'clients.f2Body': 'Proveo <strong>3 mjeseca na terenu</strong> postavljajući lokalni ured i održavši <strong>250+ sastanaka</strong> s lokalnim poduzetnicima, malim tvrtkama i velikim tanzanijskim bankama (na tržištu od 40–50 milijuna ljudi) oko rješenja za <strong>airtime i bulk SMS</strong> — gdje su me izravni razgovori s klijentima uvjerili da su stvarne povratne informacije korisnika jedan od najvažnijih dijelova svakog product putovanja.',
 
     // 05 / Role Fit
     'lens.eyebrow': '05 / Kako se uklapam u vaš tim',
