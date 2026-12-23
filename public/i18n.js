@@ -139,7 +139,7 @@ window.MM_I18N = {
     'prod.burR3': 'Međuodjelna & C-level suradnja',
     'prod.burR4': 'Procesi i način rada',
     'prod.burR5': 'Mentorstvo',
-    'prod.burR6': 'Selektivno operativno',
+    'prod.burR6': 'Specifikacija zahtjeva (po potrebi)',
     'prod.burR7': 'KPI-jevi klijentskih PoC-ova',
     'prod.burR8': 'Zapošljavanje',
 
