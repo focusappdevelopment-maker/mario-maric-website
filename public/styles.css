@@ -87,6 +87,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 86px;
+  overflow-x: clip;
 }
 
 body {
@@ -97,7 +98,7 @@ body {
   color: var(--ink);
   background-color: var(--bg-cream);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -1503,7 +1504,8 @@ code {
 .footer-links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 10px 20px;
 }
 
 .footer-links a:hover,
@@ -2013,6 +2015,16 @@ code {
 @media (max-width: 680px) {
   .header-copy-btn {
     display: none;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .resources-bridge .btn {
+    width: 100%;
   }
 
   .human-mosaic,
