@@ -259,6 +259,7 @@
     if (target === 'hr' && dict) {
       const pageMap = {
         home: 'meta.homeTitle',
+        work: 'meta.workTitle',
         silea: 'meta.sileaTitle',
         resources: 'meta.resourcesTitle'
       };

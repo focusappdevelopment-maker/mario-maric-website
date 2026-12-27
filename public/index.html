@@ -23,7 +23,7 @@
     "@type": "ProfilePage",
     "url": "https://mario-maric.com/",
     "name": "Mario Marić — End-to-End Product Professional",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-27",
     "mainEntity": {
       "@type": "Person",
       "name": "Mario Marić",
@@ -74,9 +74,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -91,12 +91,11 @@
 
       <nav class="main-nav" aria-label="Primary">
         <a href="#human-side" data-i18n="nav.who">Who I Am</a>
-        <a href="#products" data-i18n="nav.products">Products</a>
-        <a href="#silea-project" class="nav-pill-link" data-i18n="nav.silea">Silea Project</a>
+        <a href="work.html" data-i18n="nav.work">Work &amp; Journey</a>
+        <a href="silea.html" class="nav-pill-link" data-i18n="nav.silea">Silea Project</a>
         <a href="#clients" data-i18n="nav.clients">Clients</a>
-        <a href="#lens" data-i18n="nav.roleFit">Role Fit</a>
-        <a href="#experience" data-i18n="nav.journey">Journey</a>
         <a href="resources.html" data-i18n="nav.resources">Resources</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
       <div class="header-actions">
@@ -126,12 +125,11 @@
 
     <div class="mobile-nav" id="mobileNav" hidden>
       <a href="#human-side" data-i18n="nav.who">Who I Am</a>
-      <a href="#products" data-i18n="nav.products">Products</a>
-      <a href="#silea-project" data-i18n="nav.silea">Silea Project</a>
+      <a href="work.html" data-i18n="nav.work">Work &amp; Journey</a>
+      <a href="silea.html" data-i18n="nav.silea">Silea Project</a>
       <a href="#clients" data-i18n="nav.clients">Clients</a>
-      <a href="#lens" data-i18n="nav.roleFit">Role Fit</a>
-      <a href="#experience" data-i18n="nav.journey">Journey</a>
       <a href="resources.html" data-i18n="nav.resources">Resources</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
     </div>
   </header>
 
@@ -157,15 +155,20 @@
             </p>
 
             <div class="hero-ctas">
-              <a href="Mario-Maric-Portfolio-CV.pdf" download="Mario-Maric-Portfolio-CV.pdf" class="btn btn-primary btn-lg" data-i18n="hero.downloadPortfolioCv">
-                Portfolio CV (PDF) ↓
+              <a href="work.html" class="btn btn-primary btn-lg" data-i18n="hero.exploreWork">
+                Explore Work &amp; Journey →
               </a>
-              <a href="Mario-Maric-CV.pdf" download="Mario-Maric-CV.pdf" class="btn btn-outline btn-lg" data-i18n="hero.downloadCv">
-                LinkedIn CV (PDF) ↓
+              <a href="#contact" class="btn btn-outline btn-lg" data-i18n="sticky.btn">
+                Get in Touch
               </a>
-              <a href="https://www.linkedin.com/in/mario-mari%C4%87-productcv" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg" data-i18n="hero.linkedin">
-                View LinkedIn Profile ↗
-              </a>
+            </div>
+
+            <div class="hero-sublinks" aria-label="Quick downloads and profile">
+              <a href="Mario-Maric-Portfolio-CV.pdf" download="Mario-Maric-Portfolio-CV.pdf" data-i18n="hero.downloadPortfolioCv">Portfolio CV (PDF) ↓</a>
+              <span class="hero-sublinks-sep" aria-hidden="true">·</span>
+              <a href="Mario-Maric-CV.pdf" download="Mario-Maric-CV.pdf" data-i18n="hero.downloadCv">LinkedIn CV (PDF) ↓</a>
+              <span class="hero-sublinks-sep" aria-hidden="true">·</span>
+              <a href="https://www.linkedin.com/in/mario-mari%C4%87-productcv" target="_blank" rel="noopener noreferrer" data-i18n="hero.linkedin">View LinkedIn Profile ↗</a>
             </div>
           </div>
 
@@ -212,7 +215,7 @@
       </div>
     </section>
 
-    <!-- Contrasting Midnight Editorial Band: Who I Am -->
+    <!-- 01 / Contrasting Midnight Editorial Band: Who I Am -->
     <section class="section section-midnight" id="human-side">
       <div class="container">
         <div class="human-grid">
@@ -270,198 +273,63 @@
       </div>
     </section>
 
-    <!-- 02 / Products I've Led & Shipped -->
-    <section class="section section-cream" id="products">
+    <!-- 02 / Impact, Endorsement & Full Work Bridge -->
+    <section class="section section-cream" id="impact">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow" data-i18n="prod.eyebrow">02 / Product Portfolio</p>
-          <h2 data-i18n="prod.title">Products I’ve led &amp; shipped</h2>
-          <p class="section-subtitle" data-i18n="prod.subtitle">
-            Over 15 years, I’ve worked on close to 30 products—some never reached production, and others were stopped mid-flight for technical, financial, or strategic reasons. Great products are always a team effort, never a solo act. Below are the standout ones where I led vision, roadmap, budget, and alignment alongside talented engineering, design, and QA teams.
-          </p>
+          <p class="eyebrow" data-i18n="impact.eyebrow">02 / Track Record &amp; Leadership</p>
+          <h2 data-i18n="impact.title">Proven outcomes, backed by the people I’ve worked with</h2>
         </div>
 
-        <div class="product-grid">
-          <article class="product-card">
-            <div class="product-head">
-              <span class="product-org" data-i18n="prod.burOrg">Burai · Current</span>
-              <a href="https://www.burai.com/" target="_blank" rel="noopener noreferrer" class="product-link">burai.com ↗</a>
+        <div class="proof-split" style="margin-top: 0;" aria-label="Executive endorsement and product impact">
+          <article class="cpo-spotlight">
+            <div>
+              <p class="eyebrow" data-i18n="proof.cpoEyebrow">From My Manager (CPO)</p>
+              <blockquote data-i18n="proof.cpoQuote">
+                “It takes rare maturity to put the team ahead of your own title like that… Mario is more than ready for a C-level product role. Beyond his experience, he’s just a genuinely good, grounded person who cares deeply about the people and the company he works with.”
+              </blockquote>
             </div>
-            <h3 data-i18n="prod.burTitle">Burai Platform</h3>
-            <p data-i18n-html="prod.burBody">
-              AI-powered workplace productivity platform connecting to <strong>Google Workspace</strong> and <strong>Microsoft</strong> — extracting tasks from emails, capturing meeting action items via an integrated <strong>notetaker</strong>, and unifying tasks, subtasks, assignees, teams, and projects in one workspace.
-            </p>
-            <div class="product-pills">
-              <div class="pill-row">
-                <span data-i18n="prod.burP1">Google &amp; Microsoft</span>
-                <span data-i18n="prod.burP2">Meeting Notetaker</span>
-                <span data-i18n="prod.burP3">AI Task Automation</span>
+            <div class="cpo-meta">
+              <div>
+                <p class="rec-name">Tony Beretini</p>
+                <p class="rec-role" data-i18n="res.r0Role">CPO · AI Product Leader · Managed Mario directly at Burai</p>
               </div>
-              <div class="role-pills-group">
-                <span class="role-pills-label" data-i18n="prod.focusLabel">My focus</span>
-                <div class="pill-row pill-row-role">
-                  <span data-i18n="prod.burR1">People Management</span>
-                  <span data-i18n="prod.burR8">Hiring</span>
-                  <span data-i18n="prod.burR2">Strategy ↔ Operations</span>
-                  <span data-i18n="prod.burR3">Cross-Division &amp; C-Level</span>
-                  <span data-i18n="prod.burR4">Processes &amp; Ways of Working</span>
-                  <span data-i18n="prod.burR7">Client PoC KPIs</span>
-                  <span data-i18n="prod.burR5">Mentoring</span>
-                  <span data-i18n="prod.burR6">Hands-on Feature Specs (as needed)</span>
-                </div>
-              </div>
+              <a href="resources.html#recommendations" class="product-link" data-i18n="proof.allRecs">All 5 Recommendations →</a>
             </div>
           </article>
 
-          <article class="product-card">
-            <div class="product-head">
-              <span class="product-org">Sofascore</span>
-              <a href="https://www.torneo.com" target="_blank" rel="noopener noreferrer" class="product-link">torneo.com ↗</a>
-            </div>
-            <h3>Torneo <span class="product-sub" data-i18n="prod.torSub">(formerly Editor by Sofascore)</span></h3>
-            <p data-i18n-html="prod.torBody">
-              Started with a <strong>5–6 person team</strong>, scaled it to 10, and launched a 2nd cross-functional team — reaching <strong>~20 people at peak</strong>. Led the full rewrite (<strong>backend overhaul</strong>, <strong>roles &amp; permissions</strong>, Flutter &amp; <strong>iOS</strong>, multisport administration) for a platform that has since grown to <strong>3,300+ amateur tournaments across 178 countries</strong>.
-            </p>
-            <div class="product-pills">
-              <div class="pill-row">
-                <span data-i18n="prod.torP1">Scaled 5–6 → ~20 People</span>
-                <span data-i18n="prod.torP2">3,300+ Tournaments · 178 Countries</span>
-                <span data-i18n="prod.torP3">Flutter &amp; iOS</span>
-              </div>
-              <div class="role-pills-group">
-                <span class="role-pills-label" data-i18n="prod.focusLabel">My focus</span>
-                <div class="pill-row pill-row-role">
-                  <span data-i18n="prod.torR1">Hands-on Scrum (Dailies &amp; Refinements)</span>
-                  <span data-i18n="prod.torR2">User Discovery &amp; Surveys</span>
-                  <span data-i18n="prod.torR3">Design Reviews (Multi-Designer)</span>
-                  <span data-i18n="prod.torR4">Pre-Sales &amp; Product Demos</span>
-                  <span data-i18n="prod.torR5">Board, CPO &amp; Stakeholder Reviews</span>
-                  <span data-i18n="prod.torR6">Mentoring</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-head">
-              <span class="product-org" data-i18n="prod.apOrg">ASEE · 0 → 1 From Scratch</span>
-              <a href="https://cybersecurity.asee.io/mobile-app-shielding/" target="_blank" rel="noopener noreferrer" class="product-link" data-i18n="prod.apLink">Product Page ↗</a>
-            </div>
-            <h3 data-i18n="prod.apTitle">App Protector SDK</h3>
-            <p data-i18n-html="prod.apBody">
-              <strong>Built from scratch</strong> alongside the ASEE engineering team — a Runtime Application Self-Protection (RASP) SDK shielding mobile apps across banking, fintech, retail, and telecoms against tampering, reverse engineering, malware, and runtime attacks.
-            </p>
-            <div class="product-pills">
-              <div class="pill-row">
-                <span data-i18n="prod.apP1">Built From Scratch</span>
-                <span data-i18n="prod.apP2">Mobile RASP Security</span>
-                <span data-i18n="prod.apP3">Banking, Fintech, Retail &amp; Telcos</span>
-              </div>
-              <div class="role-pills-group">
-                <span class="role-pills-label" data-i18n="prod.focusLabel">My focus</span>
-                <div class="pill-row pill-row-role">
-                  <span data-i18n="prod.apR1">Hands-on PM &amp; Tech Trade-offs</span>
-                  <span data-i18n="prod.apR7">Full Product Lifecycle (Licensing &amp; EOL)</span>
-                  <span data-i18n="prod.apR8">Product Documentation &amp; Release Notes</span>
-                  <span data-i18n="prod.apR2">0 → 1 &amp; GTM Sales Pipeline</span>
-                  <span data-i18n="prod.apR3">Direct Lead Calls &amp; Events</span>
-                  <span data-i18n="prod.apR4">Sales &amp; Pre-Sales Alignment</span>
-                  <span data-i18n="prod.apR5">Product P&amp;L &amp; Revenue</span>
-                  <span data-i18n="prod.apR6">Mentoring</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-head">
-              <span class="product-org">ASEE (Asseco SEE)</span>
-              <a href="https://cybersecurity.asee.io/authentication-server/" target="_blank" rel="noopener noreferrer" class="product-link">SxS Auth Server ↗</a>
-            </div>
-            <h3 data-i18n="prod.sxsTitle">SxS Auth Server, IAM &amp; Mobile Token SDK</h3>
-            <p data-i18n-html="prod.sxsBody">
-              Owned change requests, ongoing feature evolution, and new product versions for an established flagship authentication suite across <strong>100+ bank implementations on 4 continents</strong> and <strong>20M+ end users</strong> — connected to core banking systems to validate user-initiated banking transactions under <strong>strict SLAs</strong>.
-            </p>
-            <div class="product-pills">
-              <div class="pill-row">
-                <span data-i18n="prod.sxsP1">20M+ Finance Users</span>
-                <span data-i18n="prod.sxsP2">100+ Banks · 4 Continents</span>
-                <span data-i18n="prod.sxsP3">Strict SLAs</span>
-              </div>
-              <div class="role-pills-group">
-                <span class="role-pills-label" data-i18n="prod.focusLabel">My focus</span>
-                <div class="pill-row pill-row-role">
-                  <span data-i18n="prod.sxsR1">Hands-on PM</span>
-                  <span data-i18n="prod.sxsR7">Full Product Lifecycle (Licensing &amp; EOL)</span>
-                  <span data-i18n="prod.sxsR8">Product Documentation &amp; Release Notes</span>
-                  <span data-i18n="prod.sxsR2">Change Request Triage</span>
-                  <span data-i18n="prod.sxsR3">Client Demos &amp; Onboarding</span>
-                  <span data-i18n="prod.sxsR4">Board &amp; Internal Reporting</span>
-                  <span data-i18n="prod.sxsR5">Product P&amp;L &amp; Financials</span>
-                  <span data-i18n="prod.sxsR6">Mentoring</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-head">
-              <span class="product-org">Visage Technologies AB</span>
-              <span class="product-meta-tag" data-i18n="prod.visMeta">Automotive &amp; OEMs</span>
-            </div>
-            <h3 data-i18n="prod.visTitle">Face Tracking, Analysis &amp; Recognition SDKs</h3>
-            <p data-i18n-html="prod.visBody">
-              Managed core computer vision SDKs — delivering a <strong>commercial Scania + Basler PoC</strong> tested live on Scania’s Södertälje test track, holding <strong>Huawei</strong> native camera-filter discussions, and presenting solutions as an invited potential vendor for <strong>Intel’s Project Athena (2019)</strong>.
-            </p>
-            <div class="product-pills">
-              <div class="pill-row">
-                <span data-i18n="prod.visP1">Scania Test Track PoC</span>
-                <span data-i18n="prod.visP2">Intel Athena Pitch</span>
-                <span data-i18n="prod.visP3">NIST Evaluation</span>
-              </div>
-              <div class="role-pills-group">
-                <span class="role-pills-label" data-i18n="prod.focusLabel">My focus</span>
-                <div class="pill-row pill-row-role">
-                  <span data-i18n="prod.visR1">Business Development</span>
-                  <span data-i18n="prod.visR2">Hands-on Engineering Collaboration</span>
-                  <span data-i18n="prod.visR3">Benchmarks &amp; NIST Process</span>
-                  <span data-i18n="prod.visR4">Client PoCs &amp; Demos</span>
-                  <span data-i18n="prod.visR5">Product Ownership</span>
-                  <span data-i18n="prod.visR6">Mentoring</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-head">
-              <span class="product-org">Combis d.o.o.</span>
-              <span class="product-meta-tag" data-i18n="prod.comMeta">Aviation · Telco · Public</span>
-            </div>
-            <h3 data-i18n="prod.comTitle">iFlight, Husky &amp; SRUUK Requirements</h3>
-            <p data-i18n-html="prod.comBody">
-              Represented <strong>iFlight</strong> aviation FRMS/SMS at OPS IATA (Copenhagen, 2016), followed by discussions across numerous aviation organizations (American Airlines, Rolls-Royce, regional airports); worked on <strong>Husky</strong> telco Big Data visualization and the <strong>early requirements stage of SRUUK</strong> national emergency SMS with HT.
-            </p>
-            <div class="product-pills">
-              <div class="pill-row">
-                <span data-i18n="prod.comP1">iFlight Aviation</span>
-                <span data-i18n="prod.comP2">Husky Big Data</span>
-                <span data-i18n="prod.comP3">SRUUK Requirements</span>
-              </div>
-              <div class="role-pills-group">
-                <span class="role-pills-label" data-i18n="prod.focusLabel">My focus</span>
-                <div class="pill-row pill-row-role">
-                  <span data-i18n="prod.comR1">Engineering Collaboration</span>
-                  <span data-i18n="prod.comR2">Board &amp; Client Presentations</span>
-                  <span data-i18n="prod.comR3">Cross-Vertical Status Syncs</span>
-                  <span data-i18n="prod.comR4">Business Development</span>
-                  <span data-i18n="prod.comR5">Requirements &amp; Discovery</span>
-                  <span data-i18n="prod.comR6">Enterprise Consulting</span>
-                </div>
-              </div>
-            </div>
+          <article class="impact-card">
+            <p class="eyebrow" style="margin-bottom: 2px;" data-i18n="proof.impEyebrow">Selected Product Impact</p>
+            <ul class="impact-list">
+              <li>
+                <span class="impact-metric" data-i18n="proof.m1Title">20M+ end users · 100+ banks · 4 continents</span>
+                <span class="impact-desc" data-i18n="proof.m1Desc">Owned ongoing evolution and releases for ASEE’s core-banking SxS authentication server under strict SLAs.</span>
+              </li>
+              <li>
+                <span class="impact-metric" data-i18n="proof.m2Title">3,300+ tournaments across 178 countries</span>
+                <span class="impact-desc" data-i18n="proof.m2Desc">Legacy global reach of Torneo (Sofascore), scaled from 5–6 to ~20 people and rewritten for multisport &amp; iOS.</span>
+              </li>
+              <li>
+                <span class="impact-metric" data-i18n="proof.m3Title">Two products built 0 → 1 from scratch</span>
+                <span class="impact-desc" data-i18n="proof.m3Desc">App Protector SDK (enterprise mobile RASP at ASEE) and Silea (solo full-stack EU AI product in live Closed Beta).</span>
+              </li>
+            </ul>
           </article>
         </div>
+
+        <!-- Dedicated Work & Experience Bridge -->
+        <aside class="work-bridge" aria-label="Full Product Portfolio and Career Journey">
+          <div>
+            <p class="eyebrow" data-i18n="workBridge.eyebrow">Products, Role Fit &amp; 15-Year Timeline</p>
+            <h3 data-i18n="workBridge.title">Want the full breakdown of products, responsibilities &amp; career journey?</h3>
+            <p data-i18n="workBridge.body">
+              Dive into all 6 standout products I’ve led (Burai, Torneo, App Protector SDK, SxS Auth Server, Visage SDKs, iFlight/Husky/SRUUK), switch the interactive Product Director / PM / PO role lens, and explore my complete 15-year timeline.
+            </p>
+          </div>
+          <a href="work.html" class="btn btn-primary btn-lg" data-i18n="workBridge.cta">
+            Explore Work &amp; Journey →
+          </a>
+        </aside>
       </div>
     </section>
 
@@ -504,7 +372,7 @@
       </div>
     </section>
 
-    <!-- 04 / Overall Client & Partner Portfolio -->
+    <!-- 04 / Overall Client & Partner Portfolio (With Visual Brand Logos) -->
     <section class="section section-cream" id="clients">
       <div class="container">
         <div class="section-header">
@@ -516,25 +384,143 @@
         </div>
 
         <div class="client-wall" aria-label="Client and partner portfolio">
-          <div class="client-tile"><span class="client-wordmark">UniCredit</span><span class="client-sector" data-i18n="clients.s8">Banking · Authentication &amp; RASP</span></div>
-          <div class="client-tile"><span class="client-wordmark">Intesa Sanpaolo</span><span class="client-sector" data-i18n="clients.s9">Banking · Authentication &amp; Security</span></div>
-          <div class="client-tile"><span class="client-wordmark">Visa</span><span class="client-sector" data-i18n="clients.s11">Payments · via ASEE</span></div>
-          <div class="client-tile"><span class="client-wordmark">Konzum</span><span class="client-sector" data-i18n="clients.s18">Retail · App Protector Discussions</span></div>
-          <div class="client-tile"><span class="client-wordmark">BMW</span><span class="client-sector" data-i18n="clients.s1">Automotive · Face Tracking PoC</span></div>
-          <div class="client-tile"><span class="client-wordmark">Daimler</span><span class="client-sector" data-i18n="clients.s2">Automotive · Face Tracking &amp; Recognition PoC</span></div>
-          <div class="client-tile"><span class="client-wordmark">Scania</span><span class="client-sector" data-i18n="clients.s3">Automotive · Face Tracking PoC (Test Track)</span></div>
-          <div class="client-tile"><span class="client-wordmark">Bosch Automotive</span><span class="client-sector" data-i18n="clients.s4">Automotive · Face Tracking</span></div>
-          <div class="client-tile"><span class="client-wordmark">Intel</span><span class="client-sector" data-i18n="clients.s5">Semiconductors · Face Tracking Vendor Pitch</span></div>
-          <div class="client-tile"><span class="client-wordmark">Huawei</span><span class="client-sector" data-i18n="clients.s15">Mobile OEM · Face Tracking</span></div>
-          <div class="client-tile"><span class="client-wordmark">Basler</span><span class="client-sector" data-i18n="clients.s16">Camera Manufacturer · Face Tracking &amp; Recognition</span></div>
-          <div class="client-tile"><span class="client-wordmark">SHE Media</span><span class="client-sector" data-i18n="clients.s17">Digital Media (NYC) · Face Tracking</span></div>
-          <div class="client-tile"><span class="client-wordmark">American Airlines</span><span class="client-sector" data-i18n="clients.s7">Aviation · iFlight (SMS &amp; FRMS)</span></div>
-          <div class="client-tile"><span class="client-wordmark">Rolls-Royce</span><span class="client-sector" data-i18n="clients.s6">Aviation · SMS &amp; FRMS Discussions</span></div>
-          <div class="client-tile"><span class="client-wordmark">Deutsche Telekom</span><span class="client-sector" data-i18n="clients.s13">Telecom · Data Visualization &amp; Anonymization</span></div>
-          <div class="client-tile"><span class="client-wordmark">Erste Bank</span><span class="client-sector" data-i18n="clients.s10">Banking · Automation PoC</span></div>
-          <div class="client-tile"><span class="client-wordmark">Viktor Lenac</span><span class="client-sector" data-i18n="clients.s19">Shipyard · Resource Tracking PoC</span></div>
-          <div class="client-tile"><span class="client-wordmark">Luka Rijeka</span><span class="client-sector" data-i18n="clients.s20">Maritime &amp; Port · Husky Data Visualization</span></div>
-          <div class="client-tile"><span class="client-wordmark">A1 / Telekom Austria</span><span class="client-sector" data-i18n="clients.s14">Telecom · OTT Solutions</span></div>
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 15V9.5c0-1.1.9-2 2-2h4.5v2H11.5c-.3 0-.5.2-.5.5V15H9z"/></svg>
+            </div>
+            <span class="client-wordmark">UniCredit</span>
+            <span class="client-sector" data-i18n="clients.s8">Banking · Authentication &amp; RASP</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">ISP</span></div>
+            <span class="client-wordmark">Intesa Sanpaolo</span>
+            <span class="client-sector" data-i18n="clients.s9">Banking · Authentication &amp; Security</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 24" fill="currentColor"><text x="0" y="19" font-family="Inter,sans-serif" font-size="20" font-weight="800" font-style="italic" letter-spacing="-0.03em">VISA</text></svg>
+            </div>
+            <span class="client-wordmark">Visa</span>
+            <span class="client-sector" data-i18n="clients.s11">Payments · via ASEE</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">KNZ</span></div>
+            <span class="client-wordmark">Konzum</span>
+            <span class="client-sector" data-i18n="clients.s18">Retail · App Protector Discussions</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M12 5.5v6.5H5.5A6.5 6.5 0 0 1 12 5.5zm0 13V12h6.5a6.5 6.5 0 0 1-6.5 6.5z"/></svg>
+            </div>
+            <span class="client-wordmark">BMW</span>
+            <span class="client-sector" data-i18n="clients.s1">Automotive · Face Tracking PoC</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.2l1.3 8.4 7.7 5.2-8.7-2.6L12 2.2zm0 9.8l-8.7 3.8 7.4-5.2L12 12zm0 0l1.3-1.4-1.3 1.4z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 2.5L13.5 11.2 20.5 16.5 12 13.3 3.5 16.5 10.5 11.2z"/></svg>
+            </div>
+            <span class="client-wordmark">Daimler</span>
+            <span class="client-sector" data-i18n="clients.s2">Automotive · Face Tracking &amp; Recognition PoC</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14.5c0-3 1.8-5.5 5-5.5 1.8 0 3 .9 3 2.2 0 1.3-1.1 2-2.6 2H11l3.5 3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="client-wordmark">Scania</span>
+            <span class="client-sector" data-i18n="clients.s3">Automotive · Face Tracking PoC (Test Track)</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8.5 7v10M15.5 7v10M8.5 12h7" stroke-linecap="round"/></svg>
+            </div>
+            <span class="client-wordmark">Bosch Automotive</span>
+            <span class="client-sector" data-i18n="clients.s4">Automotive · Face Tracking</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 56 24" fill="currentColor"><text x="0" y="18" font-family="Inter,sans-serif" font-size="18" font-weight="800" letter-spacing="-0.03em">intel.</text></svg>
+            </div>
+            <span class="client-wordmark">Intel</span>
+            <span class="client-sector" data-i18n="clients.s5">Semiconductors · Face Tracking Vendor Pitch</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 28 24" fill="currentColor"><path d="M14 14c-1.5-4-1.2-9 0-12 1.2 3 1.5 8 0 12zm-2.4.8C8.3 12 5.8 8 5.2 4.5c2.6 2 5.2 6 6.4 10.3zm4.8 0c1.2-4.3 3.8-8.3 6.4-10.3-.6 3.5-3.1 7.5-6.4 10.3zm-6.5 2C6 16 2.5 14 1 11.2c3.2.5 6.8 2.4 8.9 5.6zm8.2 0c2.1-3.2 5.7-5.1 8.9-5.6-1.5 2.8-5 4.8-8.9 5.6z"/></svg>
+            </div>
+            <span class="client-wordmark">Huawei</span>
+            <span class="client-sector" data-i18n="clients.s15">Mobile OEM · Face Tracking</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">BASLER</span></div>
+            <span class="client-wordmark">Basler</span>
+            <span class="client-sector" data-i18n="clients.s16">Camera Manufacturer · Face Tracking &amp; Recognition</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">SHE</span></div>
+            <span class="client-wordmark">SHE Media</span>
+            <span class="client-sector" data-i18n="clients.s17">Digital Media (NYC) · Face Tracking</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 16l9-11 2.2 3.4L8.5 16H3zm10.2-2.6L16 9.5 21 16h-5.6l-2.2-2.6z"/></svg>
+            </div>
+            <span class="client-wordmark">American Airlines</span>
+            <span class="client-sector" data-i18n="clients.s7">Aviation · iFlight (SMS &amp; FRMS)</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="2.5" width="16" height="19" rx="2"/><text x="12" y="15.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="Inter,sans-serif" font-size="10" font-weight="800">RR</text></svg>
+            </div>
+            <span class="client-wordmark">Rolls-Royce</span>
+            <span class="client-sector" data-i18n="clients.s6">Aviation · SMS &amp; FRMS Discussions</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 36 24" fill="currentColor"><path d="M5 4h14v4h-1.6c-.4-1.5-1.2-2-2.8-2h-1.1v12c0 1 .4 1.5 1.8 1.5h.7V21H8v-1.5h.7c1.4 0 1.8-.5 1.8-1.5V6H9.4c-1.6 0-2.4.5-2.8 2H5V4z"/><rect x="1" y="11" width="3" height="3"/><rect x="20" y="11" width="3" height="3"/><rect x="25" y="11" width="3" height="3"/><rect x="30" y="11" width="3" height="3"/></svg>
+            </div>
+            <span class="client-wordmark">Deutsche Telekom</span>
+            <span class="client-sector" data-i18n="clients.s13">Telecom · Data Visualization &amp; Anonymization</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">ERSTE</span></div>
+            <span class="client-wordmark">Erste Bank</span>
+            <span class="client-sector" data-i18n="clients.s10">Banking · Automation PoC</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">VL</span></div>
+            <span class="client-wordmark">Viktor Lenac</span>
+            <span class="client-sector" data-i18n="clients.s19">Shipyard · Resource Tracking PoC</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true"><span class="client-monogram">LRJ</span></div>
+            <span class="client-wordmark">Luka Rijeka</span>
+            <span class="client-sector" data-i18n="clients.s20">Maritime &amp; Port · Husky Data Visualization</span>
+          </div>
+
+          <div class="client-tile">
+            <div class="client-logo" aria-hidden="true">
+              <svg viewBox="0 0 34 24" fill="currentColor"><text x="0" y="19" font-family="Inter,sans-serif" font-size="19" font-weight="800" letter-spacing="-0.04em">A1</text></svg>
+            </div>
+            <span class="client-wordmark">A1 / Telekom Austria</span>
+            <span class="client-sector" data-i18n="clients.s14">Telecom · OTT Solutions</span>
+          </div>
         </div>
 
         <div class="delegation-strip">
@@ -546,398 +532,6 @@
             <span class="mono-tag" data-i18n="clients.f2Tag">Field Highlight · Dar es Salaam, Tanzania</span>
             <p data-i18n-html="clients.f2Body">Spent <strong>3 months on the ground</strong> setting up a local office and holding <strong>250+ meetings</strong> with local entrepreneurs, SMBs, and major Tanzanian banks (in a 40–50M market) on <strong>airtime and bulk SMS</strong> solutions — where direct client conversations proved firsthand that real customer feedback is one of the most vital parts of the product journey.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 / Interactive Role Lens -->
-    <section class="section section-paper" id="lens">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow" data-i18n="lens.eyebrow">05 / Role Fit</p>
-          <h2 data-i18n="lens.title">Where I plug into your team</h2>
-          <p class="section-subtitle" data-i18n="lens.subtitle">
-            I’m open to any product role where I can drive meaningful outcomes — from Product Owner and Product Manager to Staff/Group PM or Product Director. Switch the lens below:
-          </p>
-        </div>
-
-        <div class="lens-tabs" role="tablist" aria-label="Product role lens">
-          <button class="lens-tab active" role="tab" aria-selected="true" data-role="all" data-i18n="lens.tAll">All Product Roles</button>
-          <button class="lens-tab" role="tab" aria-selected="false" data-role="director" data-i18n="lens.tDir">Product Director / Group PM</button>
-          <button class="lens-tab" role="tab" aria-selected="false" data-role="pm" data-i18n="lens.tPm">Product Manager / Staff PM</button>
-          <button class="lens-tab" role="tab" aria-selected="false" data-role="po" data-i18n="lens.tPo">Product Owner / Senior PO</button>
-        </div>
-
-        <div class="lens-stage" id="lensPanel" aria-live="polite">
-          <div class="lens-grid">
-            <div class="lens-summary">
-              <span class="lens-badge" id="lensEyebrow">End-to-End Product Professional</span>
-              <h3 id="lensHeading">Equally at home shaping strategy with leadership and shipping the next sprint</h3>
-              <p id="lensDescription">
-                With 15 years in tech (10+ in Product Management) across startups, scale-ups, and enterprises, I bring full end-to-end product ownership — from ideation and discovery to scaling teams and shipping reliably.
-              </p>
-            </div>
-            <ul class="lens-highlights" id="lensHighlights">
-              <li><strong>End-to-End Ownership:</strong> Connecting business strategy with product execution.</li>
-              <li><strong>Scaling People &amp; Squads:</strong> Grew a product org from 2 up to 4 PMs, a Scrum Master, and a QA Lead, and scaled Torneo from 5–6 people to 2 cross-functional squads (~20 people at peak).</li>
-              <li><strong>Bias to Action &amp; Closing Loops:</strong> Proactively aligning and following through across Engineering, QA, DevOps, Security, Compliance, Legal, and HR — surfacing blockers early and resolving loose ends so nothing stalls.</li>
-              <li><strong>Enterprise Scale &amp; Compliance:</strong> Led banking products serving 20M+ users across 4 continents; fluent in GDPR, EU AI Act, and NIST standards.</li>
-              <li><strong>Hands-On AI Workflows:</strong> Experienced in utilizing Claude, GitHub Copilot, Microsoft Copilot, Antigravity, and Linear integrations to accelerate product discovery and delivery.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 / Career Journey -->
-    <section class="section section-cream" id="experience">
-      <div class="container">
-        <div class="section-header experience-header">
-          <div>
-            <p class="eyebrow" data-i18n="exp.eyebrow">06 / Career Journey</p>
-            <h2 data-i18n="exp.title">15 years across startups, scale-ups &amp; enterprises</h2>
-          </div>
-          <div class="exp-controls">
-            <button type="button" class="btn btn-outline btn-sm" id="toggleAllExp">Expand All Details</button>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <!-- Burai -->
-          <article class="exp-card is-open">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">Burai</span>
-                  <span class="exp-env">Startup</span>
-                  <span>Zagreb, Croatia</span>
-                </div>
-                <h3 class="exp-title" data-i18n-html="exp.buraiRole">Director of Product Management <span class="exp-subrole">(previously Product Owner)</span></h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.buraiDate">Feb 2025 – Present</span>
-                <button class="exp-toggle" type="button" aria-expanded="true"><span>Hide</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.buraiSum">
-              Stepped up from Product Owner to Director of Product Management in 10 months — partnering with the CPO on Burai’s AI productivity platform, growing the product org, and applying AI thoughtfully across delivery.
-            </p>
-            <div class="exp-details">
-              <div class="role-split">
-                <div>
-                  <h4 data-i18n-html="exp.buraiD1">Director of Product Management <span>(Dec 2025 – Present)</span></h4>
-                  <ul>
-                    <li data-i18n="exp.buraiD1L1">Shaping product strategy with the CPO for Burai’s Google Workspace &amp; Microsoft AI productivity platform (email task extraction, meeting notetaker, unified task &amp; project tracking).</li>
-                    <li data-i18n="exp.buraiD1L2">People management across Product Managers (growing from 2 to 4 PMs), Scrum Master, and QA Team Lead.</li>
-                    <li data-i18n="exp.buraiD1L3">Setting up and adapting processes as the startup grows and objectives pivot — closing loops across departments wherever needed.</li>
-                    <li data-i18n="exp.buraiD1L4">Using AI (Claude, Copilot, Linear integrations) to support research, PRDs, and execution delivery.</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 data-i18n-html="exp.buraiD2">Product Owner <span>(Feb 2025 – Nov 2025)</span></h4>
-                  <ul>
-                    <li data-i18n="exp.buraiD2L1">Drove product-oriented processes across the company and mentored fellow product colleagues.</li>
-                    <li data-i18n="exp.buraiD2L2">Led strategic company initiatives from a product perspective; owned backlog and roadmap.</li>
-                    <li data-i18n="exp.buraiD2L3">Coordinated internal and external teams to push priority features into production.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Sofascore -->
-          <article class="exp-card is-open">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">Sofascore</span>
-                  <span class="exp-env">Scale-up</span>
-                  <span>Zagreb, Croatia</span>
-                </div>
-                <h3 class="exp-title" data-i18n="exp.sofaRole">Senior Product Owner — Torneo (formerly Editor by Sofascore)</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.sofaDate">Apr 2023 – Mar 2025</span>
-                <button class="exp-toggle" type="button" aria-expanded="true"><span>Hide</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.sofaSum">
-              Scaled the team from 5–6 people to 10 and launched a 2nd cross-functional squad (~20 people at peak) — leading a full product &amp; backend rewrite onto Flutter/iOS and expanding from purely soccer to multisport administration.
-            </p>
-            <div class="exp-details">
-              <ul>
-                <li data-i18n="exp.sofaL1">Grew the squad from 5–6 people to 10 (Product Design, UX, Backend, Mobile, Web, QA) and launched a 2nd cross-functional team (~20 people at peak), leading both squads directly until the mentored 2nd PM took independent ownership.</li>
-                <li data-i18n-html="exp.sofaL2">Led the full rewrite into <strong>Torneo</strong>: major backend overhaul, roles &amp; permissions, Flutter &amp; iOS expansion, and evolving from soccer-only to multisport administration.</li>
-                <li data-i18n="exp.sofaL3">Defined product strategy, backlog, roadmap, and business models using Scrum, Kanban, YouTrack, Figma, Sketch, Zeplin, and Google Workspace.</li>
-                <li data-i18n="exp.sofaL4">Spoke directly with users on existing and upcoming features and supported Business Development in client discussions.</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Asseco -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">Asseco South Eastern Europe (ASEE)</span>
-                  <span class="exp-env">Enterprise</span>
-                  <span>Zagreb, Croatia</span>
-                </div>
-                <h3 class="exp-title" data-i18n="exp.assecoRole">Product Manager — SxS, App Protector, IAM &amp; Mobile Token SDK</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.assecoDate">Mar 2020 – Apr 2023</span>
-                <button class="exp-toggle" type="button" aria-expanded="false"><span>Details</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.assecoSum">
-              Owned ongoing evolution for a mature core-banking authentication server across 100+ bank implementations on 4 continents (20M+ users) under strict SLAs, and built App Protector SDK from scratch alongside engineering.
-            </p>
-            <div class="exp-details">
-              <ul>
-                <li data-i18n-html="exp.assecoL1">Owned change requests, ongoing feature evolution, and new product versions for the mature <strong>SxS</strong> authentication server connected to core banking systems to validate user-initiated transactions across <strong>100+ implementations on 4 continents</strong> and <strong>20M+ users</strong> under strict SLAs.</li>
-                <li data-i18n-html="exp.assecoL2"><strong>Built App Protector SDK from scratch</strong> alongside engineering, plus managed <strong>IAM</strong> and <strong>Mobile Token SDK</strong> in Jira and mentored product colleagues.</li>
-                <li data-i18n-html="exp.assecoL3">Owned product P&amp;L, pricing structures, and alignment across dev, marketing, and sales; 2× featured speaker at ASEE’s <strong>ALERT Conference</strong> (200+ C-level audience).</li>
-                <li data-i18n="exp.assecoL4">Key clients &amp; partners: UniCredit (Authentication &amp; RASP), Intesa Sanpaolo, Credem, Visa, and Konzum (App Protector discussions).</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Visage -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">Visage Technologies AB</span>
-                  <span class="exp-env">Scale-up / Deep Tech</span>
-                  <span>Zagreb, Croatia</span>
-                </div>
-                <h3 class="exp-title" data-i18n="exp.visageRole">Product Owner &amp; Business Development Manager — Computer Vision SDKs</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.visageDate">Feb 2018 – Mar 2020</span>
-                <button class="exp-toggle" type="button" aria-expanded="false"><span>Details</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.visageSum">
-              Managed Face Tracking, Face Analysis, and Face Recognition SDKs — delivering a commercial Scania + Basler test-track PoC in Sweden, Huawei camera-filter discussions, and an invited vendor pitch for Intel’s Project Athena.
-            </p>
-            <div class="exp-details">
-              <ul>
-                <li data-i18n-html="exp.visageL1">Owned product vision, roadmap, internal innovation pipeline, and Board reporting across <strong>Face Tracking, Face Analysis, and Face Recognition</strong> (Kanban, GitLab, NIST evaluation process &amp; documentation); mentored colleagues on client approach and project execution.</li>
-                <li data-i18n-html="exp.visageL2">Invited as a potential vendor for <strong>Intel’s Project Athena (2019)</strong> in Taipei to present Visage’s face-tracking capabilities and discuss a proof of concept for laptop presence-based unlock.</li>
-                <li data-i18n-html="exp.visageL3">Delivered a <strong>commercial PoC with Scania &amp; Basler</strong> for in-cabin driver drowsiness/alertness tracking, personally driving two trucks and a bus on Scania’s Södertälje test track alongside engineering.</li>
-                <li data-i18n-html="exp.visageL4">Presented at <strong>CES (Las Vegas)</strong>, Embedded World, F2 Fintech, SIGGRAPH (Vancouver), CVPR (Salt Lake City), and Huawei (Rome, 2018 — native camera/selfie filters).</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Combis -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">Combis d.o.o.</span>
-                  <span class="exp-env">Enterprise</span>
-                  <span>Zagreb, Croatia</span>
-                </div>
-                <h3 class="exp-title" data-i18n="exp.combisRole">Business Consultant &amp; Product Role / Business Development Manager</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.combisDate">Nov 2015 – Feb 2018</span>
-                <button class="exp-toggle" type="button" aria-expanded="false"><span>Details</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.combisSum">
-              Drove iFlight aviation software, Husky Big Data visualization, and early SRUUK national emergency SMS requirements with Croatian Telecom — plus enterprise engagements across banking, retail, maritime, and telco.
-            </p>
-            <div class="exp-details">
-              <ul>
-                <li data-i18n-html="exp.combisL1">Represented <strong>iFlight</strong> (aviation FRMS/SMS) at <strong>OPS IATA (Copenhagen, 2016)</strong>, followed by discussions across numerous aviation organizations including American Airlines, Rolls-Royce, Croatian &amp; Bosnian airports, and Zagreb’s military airport.</li>
-                <li data-i18n-html="exp.combisL2">Worked on <strong>Husky</strong> (Big Data telco visualization platform for mobility, traffic, and working-hour optimization) and contributed to the <strong>early requirements stage of SRUUK</strong> national emergency SMS with Croatian Telecom (processing scale, GDPR/privacy, UI).</li>
-                <li data-i18n="exp.combisL3">Joined Croatian Telecom’s EU SME funding delegation in Luxembourg (engaging Mastercard); worked on Erste Bank’s Automation PoC, Viktor Lenac shipyard PoC, Luka Rijeka, Deutsche Telekom Group (Data Viz &amp; Anonymization), and OTE.</li>
-                <li data-i18n-html="exp.combisL4">Attended <strong>CARTES (Cannes, 2016)</strong> and MWC; voted 3rd Best Presentation at Combis Conference 2016.</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- CS Computer Systems -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">CS Computer Systems</span>
-                  <span class="exp-env">Enterprise</span>
-                  <span>Zagreb, Croatia</span>
-                </div>
-                <h3 class="exp-title" data-i18n="exp.csRole">Product Owner &amp; Key Account Manager</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.csDate">Oct 2014 – Nov 2015</span>
-                <button class="exp-toggle" type="button" aria-expanded="false"><span>Details</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.csSum">
-              Owned backlog prioritization, end-user UX feedback, and enterprise account relationships for OTT solutions with A1 / Telekom Austria Group.
-            </p>
-            <div class="exp-details">
-              <ul>
-                <li data-i18n="exp.csL1">Controlled product backlog and coordinated internal/external dev teams for timely releases.</li>
-                <li data-i18n-html="exp.csL2">Partnered with R&amp;D to test new features and represented CS at <strong>TV Connect (London)</strong> and <strong>IBC (Amsterdam)</strong>.</li>
-                <li data-i18n-html="exp.csL3"><strong>Key Client:</strong> A1 / Telekom Austria Group.</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Infobip -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <div class="exp-meta">
-                  <span class="exp-company">Infobip</span>
-                  <span class="exp-env">Global Scale-up</span>
-                  <span>Zagreb &amp; Dar es Salaam, Tanzania</span>
-                </div>
-                <h3 class="exp-title" data-i18n="exp.infoRole">Business Development Manager</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-date" data-i18n="exp.infoDate">Jul 2013 – Oct 2014</span>
-                <button class="exp-toggle" type="button" aria-expanded="false"><span>Details</span></button>
-              </div>
-            </div>
-            <p class="exp-summary" data-i18n="exp.infoSum">
-              Opened a local office in Dar es Salaam, Tanzania (3 months on the ground) — where early client product-feedback meetings revealed the gap between client needs and existing products, sparking my move into Product Management.
-            </p>
-            <div class="exp-details">
-              <ul>
-                <li data-i18n="exp.infoL1">Completed 3 months of field work in East Africa to establish Infobip’s local office in Dar es Salaam, managing client communication, product presentations, and sales cycles.</li>
-                <li data-i18n="exp.infoL2">Sat in client meetings collecting real product feedback and reporting back to the product team — discovering firsthand the gap between customer requirements and the product, which inspired my transition into Product Management.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Speaking, AI Toolkit & Compliance / Roots -->
-    <section class="section section-paper">
-      <div class="container">
-        <div class="credentials-grid">
-        <div class="cred-card">
-          <p class="eyebrow" data-i18n="cred.speakEyebrow">Public Speaking &amp; Events</p>
-          <h3 data-i18n="cred.speakTitle">Conferences &amp; Panels</h3>
-          <p class="cred-copy" data-i18n-html="cred.speakBody">
-            Multi-time speaker, panelist, and delegate across domestic and international conferences and trade shows — including presenting in front of 200+ C-level bank, telco, government, and partner executives:
-          </p>
-          <div class="pill-row">
-            <span>ProductWorld (Opatija)</span>
-            <span>Trustech (Paris)</span>
-            <span>ASEE ALERT (2×)</span>
-            <span>JUMP IT Forum (Zagreb)</span>
-            <span>Digital Touchpoint</span>
-            <span>Technobank</span>
-            <span>Intel Project Athena (Taipei)</span>
-            <span>Embedded World</span>
-            <span>CES Las Vegas (Delegate)</span>
-            <span>F2 Fintech</span>
-            <span>B:IT.con</span>
-            <span>SIGGRAPH (Vancouver)</span>
-            <span>CVPR (Salt Lake City)</span>
-            <span>Huawei (Rome)</span>
-            <span>MWC Barcelona</span>
-            <span>MWC LA</span>
-            <span>Combis Conference</span>
-            <span>JavaCro</span>
-            <span>Javantura</span>
-            <span>OPS IATA (Copenhagen)</span>
-            <span>CARTES / Trustech (Cannes)</span>
-            <span>EU SME (Luxembourg)</span>
-            <span>IBC (Amsterdam)</span>
-            <span>TV Connect (London)</span>
-          </div>
-        </div>
-
-        <div class="cred-card">
-          <p class="eyebrow" data-i18n="cred.toolEyebrow">Hands-On AI &amp; Delivery</p>
-          <h3 data-i18n="cred.toolTitle">Modern Product Toolkit</h3>
-          <p class="cred-copy" data-i18n-html="cred.toolBody">
-            Hands-on across <strong>Claude + Linear</strong> requirement-to-dev pipelines, <strong>GitHub &amp; Microsoft Copilot</strong>, and <strong>Antigravity</strong> — alongside full fluency in both <strong>Microsoft 365</strong> and <strong>Google Workspace</strong> ecosystems:
-          </p>
-          <div class="pill-row">
-            <span>Claude</span>
-            <span>GitHub Copilot</span>
-            <span>Microsoft Copilot</span>
-            <span>Antigravity</span>
-            <span>Linear</span>
-            <span>Jira</span>
-            <span>YouTrack</span>
-            <span>GitLab</span>
-            <span>Figma</span>
-            <span>Sketch</span>
-            <span>Zeplin</span>
-            <span>Salesforce</span>
-            <span>MS Dynamics</span>
-            <span>Microsoft 365</span>
-            <span>Google Workspace</span>
-            <span>Scrum &amp; Kanban</span>
-          </div>
-        </div>
-
-        <div class="cred-card">
-          <p class="eyebrow" data-i18n="cred.compEyebrow">Compliance, Education &amp; Languages</p>
-          <h3 data-i18n="cred.compTitle">Standards &amp; Background</h3>
-          <ul class="cred-list">
-            <li>
-              <strong data-i18n="cred.compL1Title">Regulatory &amp; Security Literacy</strong><br />
-              <span data-i18n-html="cred.compL1Body">Hands-on familiarity with <strong>GDPR</strong>, <strong>EU AI Act / Cloud Act</strong>, security compliance, and <strong>NIST</strong> face-recognition evaluation standards.</span>
-            </li>
-            <li>
-              <strong data-i18n="cred.compL2Title">University of Zagreb</strong><br />
-              <span data-i18n="cred.compL2Body">Master’s Degree in Economics (Trade &amp; Commerce, 2006 – 2010)</span>
-            </li>
-            <li>
-              <strong data-i18n="cred.compL3Title">Languages</strong><br />
-              <span data-i18n="cred.compL3Body">Croatian (Native / Bilingual) · English (Full Professional)</span>
-            </li>
-          </ul>
-        </div>
-        </div>
-
-        <!-- Executive Endorsement & Selected Impact (Surfaced on Main Page) -->
-        <div class="proof-split" aria-label="Executive endorsement and product impact">
-          <article class="cpo-spotlight">
-            <div>
-              <p class="eyebrow" data-i18n="proof.cpoEyebrow">From My Manager (CPO)</p>
-              <blockquote data-i18n="proof.cpoQuote">
-                “It takes rare maturity to put the team ahead of your own title like that… Mario is more than ready for a C-level product role. Beyond his experience, he’s just a genuinely good, grounded person who cares deeply about the people and the company he works with.”
-              </blockquote>
-            </div>
-            <div class="cpo-meta">
-              <div>
-                <p class="rec-name">Tony Beretini</p>
-                <p class="rec-role" data-i18n="res.r0Role">CPO · AI Product Leader · Managed Mario directly at Burai</p>
-              </div>
-              <a href="resources.html#recommendations" class="product-link" data-i18n="proof.allRecs">All 5 Recommendations →</a>
-            </div>
-          </article>
-
-          <article class="impact-card">
-            <p class="eyebrow" style="margin-bottom: 2px;" data-i18n="proof.impEyebrow">Selected Product Impact</p>
-            <ul class="impact-list">
-              <li>
-                <span class="impact-metric" data-i18n="proof.m1Title">20M+ end users · 100+ banks · 4 continents</span>
-                <span class="impact-desc" data-i18n="proof.m1Desc">Owned ongoing evolution and releases for ASEE’s core-banking SxS authentication server under strict SLAs.</span>
-              </li>
-              <li>
-                <span class="impact-metric" data-i18n="proof.m2Title">3,300+ tournaments across 178 countries</span>
-                <span class="impact-desc" data-i18n="proof.m2Desc">Legacy global reach of Torneo (Sofascore), scaled from 5–6 to ~20 people and rewritten for multisport &amp; iOS.</span>
-              </li>
-              <li>
-                <span class="impact-metric" data-i18n="proof.m3Title">Two products built 0 → 1 from scratch</span>
-                <span class="impact-desc" data-i18n="proof.m3Desc">App Protector SDK (enterprise mobile RASP at ASEE) and Silea (solo full-stack EU AI product in live Closed Beta).</span>
-              </li>
-            </ul>
-          </article>
         </div>
 
         <!-- Resources & Recommendations Bridge -->
@@ -955,17 +549,50 @@
         </aside>
       </div>
     </section>
+
+    <!-- 05 / Dedicated Closing Contact Band -->
+    <section class="section section-midnight" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <p class="eyebrow eyebrow-sand" data-i18n="contact.eyebrow">05 / Get in Touch</p>
+          <h2 data-i18n="contact.title">Let’s have a straightforward conversation.</h2>
+          <p class="contact-copy" data-i18n="contact.copy">
+            Open to Product Director, Group/Staff PM, Senior PM, and Senior Product Owner roles across startups, scale-ups, and enterprises — remote, hybrid, or Zagreb-based.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:mmaricm@gmail.com?subject=Product%20Opportunity%20%E2%80%94%20Let's%20Connect" class="btn btn-primary btn-lg" data-i18n="contact.emailBtn">
+              Email mmaricm@gmail.com ↗
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" data-copy-email="mmaricm@gmail.com" data-i18n="hero.copyEmail">
+              Copy Email
+            </button>
+            <a href="https://www.linkedin.com/in/mario-mari%C4%87-productcv" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg" data-i18n="sticky.linkedin">
+              Connect on LinkedIn
+            </a>
+          </div>
+          <div class="contact-meta-row">
+            <a href="Mario-Maric-Portfolio-CV.pdf" download="Mario-Maric-Portfolio-CV.pdf" data-i18n="hero.downloadPortfolioCv">Portfolio CV (PDF) ↓</a>
+            <span>·</span>
+            <a href="Mario-Maric-CV.pdf" download="Mario-Maric-CV.pdf" data-i18n="hero.downloadCv">LinkedIn CV (PDF) ↓</a>
+            <span>·</span>
+            <a href="work.html" data-i18n="nav.work">Work &amp; Journey</a>
+            <span>·</span>
+            <a href="resources.html" data-i18n="nav.resources">Resources</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Mario Marić · Zagreb, Croatia</p>
       <div class="footer-links">
+        <a href="work.html" data-i18n="nav.work">Work &amp; Journey</a>
         <a href="silea.html" data-i18n="footer.silea">Silea Personal Project</a>
         <a href="resources.html" data-i18n="nav.resources">Resources</a>
         <a href="https://www.linkedin.com/in/mario-mari%C4%87-productcv" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="mailto:mmaricm@gmail.com">mmaricm@gmail.com</a>
-        <button type="button" class="text-btn" onclick="window.print()" data-i18n="footer.print">Print / Save PDF</button>
       </div>
     </div>
   </footer>
@@ -998,7 +625,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="i18n.js?v=10"></script>
-  <script src="app.js?v=10"></script>
+  <script src="i18n.js?v=11"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

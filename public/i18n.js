@@ -6,18 +6,22 @@ window.MM_I18N = {
   hr: {
     // Document titles
     'meta.homeTitle': 'Mario Marić — End-to-End Product profesionalac',
+    'meta.workTitle': 'Proizvodi, uloge i karijerni put — Mario Marić',
     'meta.sileaTitle': 'Silea osobni projekt — End-to-End izradio Mario Marić',
     'meta.resourcesTitle': 'Resursi i javni trag — Mario Marić',
 
     // Navigation
     'nav.who': 'Tko sam',
+    'nav.work': 'Proizvodi i iskustvo',
+    'nav.overview': 'Pregled',
     'nav.products': 'Proizvodi',
     'nav.silea': 'Silea projekt',
     'nav.clients': 'Klijenti',
     'nav.roleFit': 'Uloge',
     'nav.journey': 'Iskustvo',
     'nav.resources': 'Resursi',
-    'nav.back': '← Natrag na portfolio',
+    'nav.contact': 'Kontakt',
+    'nav.back': '← Natrag na pregled',
     'nav.origin': 'Kako je nastalo',
     'nav.mobileApp': 'Mobilna aplikacija',
     'nav.adminPortal': 'Admin & nadzor',
@@ -27,6 +31,7 @@ window.MM_I18N = {
     'hero.status': 'Otvoren za Product uloge · PO · PM · Staff / Group PM · Product Director',
     'hero.title': 'Product, <span class="serif-accent">end to end</span>.<br />Čovjek na prvom mjestu.<br />Izgrađeno s dobrim timovima.',
     'hero.lead': 'Ja sam <strong>Mario Marić</strong> — end-to-end product profesionalac s <strong>15 godina iskustva</strong> (<strong>10+ u Product Managementu</strong>) u <strong>startupima, scale-upima i enterprise sustavima</strong>. Prije svega, čovjek sam iz stvarnog života: suprug, otac petero djece, dugogodišnji nogometaš i product lider koji AI koristi promišljeno — tamo gdje doista pomaže.',
+    'hero.exploreWork': 'Istražite proizvode i iskustvo →',
     'hero.linkedin': 'Pogledajte LinkedIn profil ↗',
     'hero.downloadPortfolioCv': 'Portfolio životopis (PDF) ↓',
     'hero.downloadCv': 'LinkedIn životopis (PDF) ↓',
@@ -68,8 +73,17 @@ window.MM_I18N = {
     'who.c4Title': 'Blizu stvarnih problema',
     'who.c4Body': 'Bilo da testiram praćenje lica u Scania kamionima u Švedskoj, nastupam pred 200+ C-level lidera ili otvaram ured u Dar es Salaamu — problem volim vidjeti iz prve ruke.',
 
-    // 02 / Products
-    'prod.eyebrow': '02 / Portfelj proizvoda',
+    // 02 / Products & Work Subpage
+    'work.eyebrow': 'Proizvodi, uloge i iskustvo',
+    'work.title': 'Isporučeni proizvodi, <span class="serif-accent">uloge</span> i 15 godina iskustva.',
+    'work.lead': 'Puni detalji iza ključnih rezultata — istaknuti proizvodi koje sam vodio uz snažne timove, kako se uklapam u Product Director, PM ili PO uloge te cjeloviti pregled 15-godišnje karijere kroz startupe, scale-upe i enterprise sustave.',
+    'impact.eyebrow': '02 / Rezultati i preporuke',
+    'impact.title': 'Dokazani rezultati, potvrđeni riječima ljudi s kojima sam radio',
+    'workBridge.eyebrow': 'Proizvodi, uloge i 15 godina karijere',
+    'workBridge.title': 'Želite detaljan pregled proizvoda, odgovornosti i karijernog puta?',
+    'workBridge.body': 'Istražite svih 6 istaknutih proizvoda koje sam vodio (Burai, Torneo, App Protector SDK, SxS Auth Server, Visage SDK-ovi, iFlight/Husky/SRUUK), prebacite interaktivni pogled za Product Director / PM / PO uloge i prođite cjelovitu 15-godišnju karijeru.',
+    'workBridge.cta': 'Istražite proizvode i iskustvo →',
+    'prod.eyebrow': '01 / Portfelj proizvoda',
     'prod.title': 'Proizvodi koje sam vodio i isporučio',
     'prod.subtitle': 'Tijekom 15 godina radio sam na gotovo 30 proizvoda — neki nikad nisu stigli do produkcije, a drugi su zaustavljeni u hodu iz tehničkih, financijskih ili strateških razloga. Vrhunski proizvodi uvijek su timski rad, nikad rezultat jedne osobe. Ispod su najistaknutiji proizvodi na kojima sam vodio viziju, roadmap, budžet i usklađivanje uz izvrsne inženjerske, dizajnerske i QA timove.',
     'prod.focusLabel': 'Moj fokus',
@@ -201,7 +215,7 @@ window.MM_I18N = {
     'clients.f2Body': 'Proveo <strong>3 mjeseca na terenu</strong> postavljajući lokalni ured i održavši <strong>250+ sastanaka</strong> s lokalnim poduzetnicima, malim tvrtkama i velikim tanzanijskim bankama (na tržištu od 40–50 milijuna ljudi) oko rješenja za <strong>airtime i bulk SMS</strong> — gdje su me izravni razgovori s klijentima uvjerili da su stvarne povratne informacije korisnika jedan od najvažnijih dijelova svakog product putovanja.',
 
     // 05 / Role Fit
-    'lens.eyebrow': '05 / Kako se uklapam u vaš tim',
+    'lens.eyebrow': '02 / Kako se uklapam u vaš tim',
     'lens.title': 'Gdje donosim najveću vrijednost',
     'lens.subtitle': 'Otvoren sam za sve product uloge u kojima mogu ostvariti stvarni rezultat — od Product Ownera i Product Managera do Staff/Group PM-a ili Product Directora. Odaberite pogled:',
     'lens.tAll': 'Sve Product uloge',
@@ -210,7 +224,7 @@ window.MM_I18N = {
     'lens.tPo': 'Product Owner / Senior PO',
 
     // 06 / Career Journey
-    'exp.eyebrow': '06 / Karijerni put',
+    'exp.eyebrow': '03 / Karijerni put',
     'exp.title': '15 godina kroz startupe, scale-upe i enterprise',
     'exp.expandAll': 'Prikažite sve detalje',
     'exp.collapseAll': 'Sakrijte sve detalje',
@@ -308,6 +322,12 @@ window.MM_I18N = {
     'bridge.title': 'Želite vidjeti objavljene članke, predavanja i preporuke kolega?',
     'bridge.body': 'Istražite odabranu arhivu provjerljivih javnih poveznica iz posljednjih deset godina — uključujući 5 preporuka (od mog CPO-a, Direktora Product Designa i članova tima), 6 objavljenih članaka, snimljena predavanja i medijske objave.',
     'bridge.cta': 'Istražite resurse i preporuke →',
+
+    // Closing Contact Band
+    'contact.eyebrow': '05 / Kontakt',
+    'contact.title': 'Razgovarajmo otvoreno i konkretno.',
+    'contact.copy': 'Otvoren sam za uloge Product Directora, Group/Staff PM-a, Senior PM-a i Senior Product Ownera u startupima, scale-upima i enterprise tvrtkama — remote, hibridno ili u Zagrebu.',
+    'contact.emailBtn': 'Pošaljite email (mmaricm@gmail.com) ↗',
 
     // Footer & Sticky Contact
     'footer.silea': 'Silea osobni projekt',
