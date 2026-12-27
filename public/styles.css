@@ -1625,13 +1625,15 @@ code {
 }
 
 .section-midnight .btn-outline {
-  border-color: rgba(255, 255, 255, 0.25);
-  color: #f6f2ea;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.36);
+  color: #ffffff;
 }
 
 .section-midnight .btn-outline:hover {
-  border-color: var(--sand);
-  color: var(--sand);
+  background: rgba(255, 255, 255, 0.16);
+  border-color: #ffffff;
+  color: #ffffff;
 }
 
 .contact-copy {
