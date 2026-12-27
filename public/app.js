@@ -246,6 +246,53 @@
     });
   }
 
+  // 4b. Expandable Product Cards (work.html)
+  const prodCards = document.querySelectorAll('.product-card-expandable');
+  const toggleAllProdBtn = document.getElementById('toggleAllProd');
+
+  function prodLabelFor(open) {
+    if (currentLang === 'hr') return open ? 'Prikažite manje ▴' : 'Prikažite više ▾';
+    return open ? 'Show Less ▴' : 'Read More ▾';
+  }
+
+  function setProdOpen(card, open) {
+    card.classList.toggle('is-open', open);
+    const btn = card.querySelector('.product-more-btn');
+    if (btn) {
+      btn.setAttribute('aria-expanded', String(open));
+      btn.querySelector('span').textContent = prodLabelFor(open);
+    }
+  }
+
+  function syncToggleAllProdLabel() {
+    if (!toggleAllProdBtn) return;
+    const allOpen = Array.from(prodCards).every((c) => c.classList.contains('is-open'));
+    if (currentLang === 'hr') {
+      toggleAllProdBtn.textContent = allOpen ? 'Sakrijte sve proizvode' : 'Prikažite sve proizvode';
+    } else {
+      toggleAllProdBtn.textContent = allOpen ? 'Collapse All Products' : 'Expand All Products';
+    }
+  }
+
+  prodCards.forEach((card) => {
+    const btn = card.querySelector('.product-more-btn');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const isOpen = card.classList.contains('is-open');
+        setProdOpen(card, !isOpen);
+        syncToggleAllProdLabel();
+      });
+    }
+  });
+
+  if (toggleAllProdBtn) {
+    toggleAllProdBtn.addEventListener('click', () => {
+      const allOpen = Array.from(prodCards).every((c) => c.classList.contains('is-open'));
+      prodCards.forEach((card) => setProdOpen(card, !allOpen));
+      syncToggleAllProdLabel();
+    });
+  }
+
   // 5. Language Switcher (EN / HR)
   function applyLanguage(lang, updateUrl) {
     const target = lang === 'hr' ? 'hr' : 'en';
@@ -291,6 +338,11 @@
       if (btn) btn.querySelector('span').textContent = labelFor(card.classList.contains('is-open'));
     });
     syncToggleAllLabel();
+    prodCards.forEach((card) => {
+      const btn = card.querySelector('.product-more-btn');
+      if (btn) btn.querySelector('span').textContent = prodLabelFor(card.classList.contains('is-open'));
+    });
+    syncToggleAllProdLabel();
 
     if (updateUrl && window.history && window.history.replaceState) {
       const url = new URL(window.location.href);

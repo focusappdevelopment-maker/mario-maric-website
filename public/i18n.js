@@ -87,6 +87,12 @@ window.MM_I18N = {
     'prod.title': 'Proizvodi koje sam vodio i isporučio',
     'prod.subtitle': 'Tijekom 15 godina radio sam na gotovo 30 proizvoda — neki nikad nisu stigli do produkcije, a drugi su zaustavljeni u hodu iz tehničkih, financijskih ili strateških razloga. Vrhunski proizvodi uvijek su timski rad, nikad rezultat jedne osobe. Ispod su najistaknutiji proizvodi na kojima sam vodio viziju, roadmap, budžet i usklađivanje uz izvrsne inženjerske, dizajnerske i QA timove.',
     'prod.focusLabel': 'Moj fokus',
+    'prod.burShort': 'AI platforma za poslovnu produktivnost koja spaja Google Workspace i Microsoft e-mailove, zadatke sa sastanaka i projekte.',
+    'prod.torShort': 'Multisport platforma za organizaciju amaterskih turnira, timova i rezultata na globalnoj razini.',
+    'prod.apShort': 'Runtime Application Self-Protection (RASP) SDK koji štiti mobilne aplikacije od neovlaštenih izmjena, reverznog inženjeringa i napada.',
+    'prod.sxsShort': 'Enterprise bankarski autentifikacijski sustav povezan s core banking sustavima za validaciju korisničkih transakcija uz stroge SLA uvjete.',
+    'prod.visShort': 'Computer vision SDK-ovi za praćenje lica u stvarnom vremenu, analizu izraza i biometrijsko prepoznavanje lica za automobilsku i OEM industriju.',
+    'prod.comShort': 'Enterprise rješenja za sigurnost u avijaciji (FRMS/SMS), telekom Big Data vizualizaciju i nacionalni sustav ranog upozoravanja.',
 
     'prod.sxsTitle': 'SxS Auth Server, IAM & Mobile Token SDK',
     'prod.sxsBody': 'Vodio zahtjeve za promjenama, daljnji razvoj funkcionalnosti i nove verzije zrelog bankarskog autentifikacijskog sustava s <strong>100+ implementacija na 4 kontinenta</strong> i <strong>20M+ krajnjih korisnika</strong> — povezanog s core banking sustavima za validaciju transakcija koje korisnici iniciraju prema banci uz <strong>stroge SLA uvjete</strong>.',
