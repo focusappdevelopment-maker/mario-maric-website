@@ -55,7 +55,7 @@ window.MM_I18N = {
 
     // 01 / Who I Am
     'who.eyebrow': '01 / Tko sam',
-    'who.title': 'Stvarni život na prvom mjestu. <span class="serif-accent-light">Product</span>, end to end.',
+    'who.title': 'Product, <span class="serif-accent-light">end to end</span>.',
     'who.lead': 'Donosim visoku predanost i prilagodljivost kad se pojavi nešto zaista hitno — uz snažno uvjerenje u zdrav, održiv balans privatnog i poslovnog života.',
     'who.p1': 'Prije bilo koje titule, <strong>suprug sam i otac petero djece</strong>. To je srž onoga tko jesam. Drži me čvrsto na zemlji i brusi strpljenje, empatiju te sposobnost jasnog postavljanja prioriteta kad se deset stvari događa odjednom.',
     'who.p2': 'Izvan obitelji i posla, pronaći ćete me na terenu — igram <strong>squash</strong>, <strong>padel</strong> ili pratim <strong>nogomet</strong>. Volim igru od djetinjstva i igrao sam amatersku ligu <strong>15 godina</strong>.',
@@ -72,7 +72,7 @@ window.MM_I18N = {
     'who.c4Num': '04 · Teren',
     'who.c4Title': 'Blizu stvarnih problema',
     'who.c4Body': 'Bilo da testiram praćenje lica u Scania kamionima u Švedskoj, nastupam pred 200+ C-level lidera ili otvaram ured u Dar es Salaamu — problem volim vidjeti iz prve ruke.',
-    'who.v1Cap': 'Gdje Product stoji u svakoj softverskoj tvrtki — spaja strategiju, korisnike, inženjering, dizajn i poslovnu isporuku.',
+    'who.v1Cap': 'Gdje Product stoji u svakoj softverskoj tvrtki — spaja ideaciju, strategiju, korisnike, inženjering, dizajn i poslovnu isporuku.',
     'who.v2Cap': 'Nastup na pozornici ASEE ALERT konferencije pred 200+ C-level lidera iz banaka, telekoma i državnih institucija.',
 
     // 02 / Products & Work Subpage
