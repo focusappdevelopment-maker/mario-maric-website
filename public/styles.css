@@ -1060,6 +1060,68 @@ code {
   margin-top: 2px;
 }
 
+/* Visual Media Cards with Hover Context Overlay (resources.html) */
+.resource-card {
+  gap: 12px;
+}
+
+.resource-card h3 {
+  font-size: 1.08rem;
+  line-height: 1.28;
+}
+
+.resource-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--midnight);
+  margin-top: auto;
+  outline: none;
+}
+
+.resource-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.resource-card:hover .resource-media img,
+.resource-media:focus .resource-media img {
+  transform: scale(1.04);
+}
+
+.resource-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 14px 16px;
+  background: rgba(14, 21, 31, 0.92);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  overflow-y: auto;
+}
+
+.resource-card:hover .resource-overlay,
+.resource-card:focus-within .resource-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.resource-overlay p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #eef2f7;
+}
+
 .product-meta-tag {
   font-family: var(--font-mono);
   font-size: 0.71rem;
