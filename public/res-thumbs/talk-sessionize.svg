@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Intel Project Athena">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Sessionize">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#141e2b"/>
@@ -14,8 +14,8 @@
   <rect x="0" y="0" width="640" height="6" fill="#1f4e5f"/>
   <circle cx="545" cy="290" r="110" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5"/>
   <circle cx="545" cy="290" r="68" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
-  <text x="44" y="96" fill="#d9b88c" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">TAIPEI, TAIWAN · MAY 2019</text>
-  <text x="44" y="186" fill="#ffffff" font-family="Inter, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Intel Project Athena</text>
+  <text x="44" y="96" fill="#d9b88c" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">OFFICIAL SPEAKER PROFILE</text>
+  <text x="44" y="186" fill="#ffffff" font-family="Inter, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Sessionize</text>
   <rect x="44" y="212" width="56" height="4" rx="2" fill="#1f4e5f"/>
-  <text x="44" y="256" fill="#c5d0df" font-family="Inter, -apple-system, sans-serif" font-size="20" font-weight="500">Invited Vendor Symposium · Visage</text>
+  <text x="44" y="256" fill="#c5d0df" font-family="Inter, -apple-system, sans-serif" font-size="20" font-weight="500">Product Management · Cybersecurity · Compliance</text>
 </svg>
