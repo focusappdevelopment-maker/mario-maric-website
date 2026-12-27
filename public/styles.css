@@ -882,7 +882,7 @@ code {
 }
 
 .product-card-expandable {
-  align-self: start;
+  height: 100%;
 }
 
 .product-summary {
@@ -890,6 +890,11 @@ code {
   line-height: 1.58;
   color: var(--ink-secondary);
   margin: 0;
+  flex: 1;
+}
+
+.product-card-expandable.is-open .product-summary {
+  flex: 0 0 auto;
 }
 
 .product-more-btn {
