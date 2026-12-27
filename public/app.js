@@ -73,7 +73,7 @@
           'Proven ownership across B2C scale-ups (Sofascore/Torneo), enterprise B2B (banking security, computer vision, telecom), and 0 → 1 product creation (App Protector SDK & Silea).',
         highlights: [
           '<strong>Full-Lifecycle Craft:</strong> Led flagship banking auth (20M+ users, 100+ banks), built App Protector SDK from scratch with engineering, and created Silea 0 → 1.',
-          '<strong>Customer &amp; Market Closeness:</strong> User interviews, enterprise workshops, commercial PoCs (Scania test track), and 200+ C-level conference talks.',
+          '<strong>Customer &amp; Market Closeness:</strong> User interviews, enterprise workshops, commercial PoCs (Scania test track), and 100+ C-level conference talks.',
           '<strong>Compliance &amp; Commercial Fluency:</strong> Product P&amp;L, pricing, plus hands-on GDPR, EU AI Act / Cloud Act, and NIST standards literacy.',
           '<strong>Practical AI Leverage:</strong> Claude + Linear requirement pipelines, Copilot, and Antigravity for PRDs, analysis, QA/UAT, and execution.'
         ]
@@ -124,7 +124,7 @@
           'Dokazana odgovornost u B2C scale-upima (Sofascore/Torneo), enterprise B2B okruženjima (bankarska sigurnost, computer vision, telekomi) i 0 → 1 razvoju proizvoda (App Protector SDK i Silea).',
         highlights: [
           '<strong>Cijeli životni ciklus:</strong> Vodio ključnu bankarsku autentifikaciju (20M+ korisnika, 100+ banaka), s timom od nule izgradio App Protector SDK te samostalno stvorio Sileu 0 → 1.',
-          '<strong>Bliskost korisnicima i tržištu:</strong> Razgovori s korisnicima, enterprise radionice, komercijalni PoC-ovi (Scanijina testna staza) i predavanja pred 200+ C-level lidera.',
+          '<strong>Bliskost korisnicima i tržištu:</strong> Razgovori s korisnicima, enterprise radionice, komercijalni PoC-ovi (Scanijina testna staza) i predavanja pred 100+ C-level lidera.',
           '<strong>Regulativa i komercijala:</strong> P&amp;L proizvoda, cjenovni modeli te praktično poznavanje GDPR-a, EU AI Act / Cloud Act dokumentacije i NIST standarda.',
           '<strong>Praktična primjena AI-a:</strong> Claude + Linear tok zahtjeva, Copilot i Antigravity za PRD-ove, analize, QA/UAT i isporuku.'
         ]

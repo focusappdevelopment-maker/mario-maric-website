@@ -71,9 +71,9 @@ window.MM_I18N = {
     'who.c3Body': 'AI je snažan kopilot za istraživanje, prototipove i tokove rada, dok empatija, jasnoća i teške odluke ostaju osobne — pravi alat za pravi trenutak, bez dogme.',
     'who.c4Num': '04 · Teren',
     'who.c4Title': 'Blizu stvarnih problema',
-    'who.c4Body': 'Bilo da testiram praćenje lica u Scania kamionima u Švedskoj, nastupam pred 200+ C-level lidera ili otvaram ured u Dar es Salaamu — problem volim vidjeti iz prve ruke.',
+    'who.c4Body': 'Bilo da testiram praćenje lica u Scania kamionima u Švedskoj, nastupam pred 100+ C-level lidera ili otvaram ured u Dar es Salaamu — problem volim vidjeti iz prve ruke.',
     'who.v1Cap': 'Gdje Product stoji u svakoj softverskoj tvrtki — spaja ideaciju, strategiju, korisnike, inženjering, dizajn i poslovnu isporuku.',
-    'who.v2Cap': 'Nastup na pozornici ASEE ALERT konferencije pred 200+ C-level lidera iz banaka, telekoma i državnih institucija.',
+    'who.v2Cap': 'Nastup na pozornici ASEE ALERT konferencije pred 100+ C-level lidera iz banaka, telekoma i državnih institucija.',
 
     // 02 / Products & Work Subpage
     'work.eyebrow': 'Proizvodi, uloge i iskustvo',
@@ -266,7 +266,7 @@ window.MM_I18N = {
     'exp.assecoSum': 'Vodio daljnji razvoj zrelog bankarskog autentifikacijskog sustava sa 100+ implementacija na 4 kontinenta (20M+ korisnika) pod strogim SLA uvjetima te s timom od nule izgradio App Protector SDK.',
     'exp.assecoL1': 'Odgovornost za zahtjeve za promjenama, razvoj funkcionalnosti i nove verzije zrelog <strong>SxS</strong> autentifikacijskog servera povezanog s core banking sustavima za validaciju korisničkih transakcija (<strong>100+ implementacija na 4 kontinenta</strong>, <strong>20M+ korisnika</strong>, strogi SLA).',
     'exp.assecoL2': '<strong>Izgradio App Protector SDK od nule</strong> uz inženjerski tim, uz vođenje <strong>IAM</strong> i <strong>Mobile Token SDK</strong> proizvoda u Jiri te mentoriranje kolega.',
-    'exp.assecoL3': 'Odgovornost za P&L proizvoda, cjenovne modele i usklađivanje razvoja, marketinga i prodaje; 2× govornik na ASEE <strong>ALERT konferenciji</strong> (200+ C-level sudionika).',
+    'exp.assecoL3': 'Odgovornost za P&L proizvoda, cjenovne modele i usklađivanje razvoja, marketinga i prodaje; 2× govornik na ASEE <strong>ALERT konferenciji</strong> (100+ C-level sudionika).',
     'exp.assecoL4': 'Ključni klijenti i partneri: UniCredit (autentifikacija & RASP), Intesa Sanpaolo, Credem, Visa i Konzum (razgovori za App Protector).',
 
     'exp.visageRole': 'Product Owner & Business Development Manager — Computer Vision SDK-ovi',
@@ -301,7 +301,7 @@ window.MM_I18N = {
     // Bottom 3 Credential Cards
     'cred.speakEyebrow': 'Javni nastupi i događanja',
     'cred.speakTitle': 'Konferencije i paneli',
-    'cred.speakBody': 'Višestruki govornik, panelist i sudionik domaćih i međunarodnih konferencija i sajmova — uključujući nastupe pred 200+ C-level lidera banaka, telekoma, državnih institucija i partnera:',
+    'cred.speakBody': 'Višestruki govornik, panelist i sudionik domaćih i međunarodnih konferencija i sajmova — uključujući nastupe pred 100+ C-level lidera banaka, telekoma, državnih institucija i partnera:',
     'cred.toolEyebrow': 'Praktični AI i isporuka',
     'cred.toolTitle': 'Moderni Product alati',
     'cred.toolBody': 'Praktično iskustvo s <strong>Claude + Linear</strong> integracijama za tok zahtjeva prema razvoju, <strong>GitHub & Microsoft Copilotom</strong> te <strong>Antigravityjem</strong> — uz potpuno vladanje <strong>Microsoft 365</strong> i <strong>Google Workspace</strong> ekosustavima:',
@@ -454,7 +454,7 @@ window.MM_I18N = {
     'res.p1Title': 'Rep.hr — Izvještaj s ALERT konferencije',
     'res.p1Body': 'Izvještaj tehnološkog portala s ASEE-ove konferencije kibernetičke sigurnosti ALERT o suvremenim prijetnjama i korporativnoj sigurnosti.',
     'res.p2Title': 'ASEE ALERT konferencija — službeni sažetak',
-    'res.p2Body': 'Službeni pregled ASEE-ove ALERT konferencije na kojoj sam izlagao pred 200+ C-level dionika iz banaka, telekoma i državnih institucija.',
+    'res.p2Body': 'Službeni pregled ASEE-ove ALERT konferencije na kojoj sam izlagao pred 100+ C-level dionika iz banaka, telekoma i državnih institucija.',
     'res.p3Title': 'Combis predstavio Husky na Trustech / CARTES (Cannes)',
     'res.p3Body': 'Službeno priopćenje Hrvatskog Telekoma o predstavljanju Combisovog Big Data rješenja Husky na međunarodnom financijsko-tehnološkom sajmu u Cannesu.',
     'res.p4Title': 'Digital Touchpoint konferencija',
