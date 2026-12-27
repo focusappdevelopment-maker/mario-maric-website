@@ -72,6 +72,8 @@ window.MM_I18N = {
     'who.c4Num': '04 · Teren',
     'who.c4Title': 'Blizu stvarnih problema',
     'who.c4Body': 'Bilo da testiram praćenje lica u Scania kamionima u Švedskoj, nastupam pred 200+ C-level lidera ili otvaram ured u Dar es Salaamu — problem volim vidjeti iz prve ruke.',
+    'who.v1Cap': 'Gdje Product stoji u svakoj softverskoj tvrtki — spaja strategiju, korisnike, inženjering, dizajn i poslovnu isporuku.',
+    'who.v2Cap': 'Nastup na pozornici ASEE ALERT konferencije pred 200+ C-level lidera iz banaka, telekoma i državnih institucija.',
 
     // 02 / Products & Work Subpage
     'work.eyebrow': 'Proizvodi, uloge i iskustvo',
@@ -196,6 +198,7 @@ window.MM_I18N = {
     'clients.eyebrow': '04 / Portfelj klijenata i partnera',
     'clients.title': 'Globalni brendovi i regionalni lideri s kojima sam radio',
     'clients.subtitle': 'Odabir najistaknutijih brendova iz komercijalnih PoC projekata, enterprise implementacija, radionica i razgovora na izvršnoj razini u automobilskoj, bankarskoj, zrakoplovnoj, pomorskoj, maloprodajnoj, medijskoj i telco industriji — uz stotine dodatnih regionalnih tvrtki, poduzetnika i potencijalnih klijenata s kojima sam razgovarao kroz međunarodne sajmove i prodajne procese.',
+    'clients.hoverHint': 'Prijeđite mišem ili dodirnite bilo koji logotip za kontekst suradnje.',
     'clients.s1': 'Automobilska · Face Tracking PoC',
     'clients.s2': 'Automobilska · Face Tracking & Recognition PoC',
     'clients.s3': 'Automobilska · Face Tracking PoC (Testna staza)',

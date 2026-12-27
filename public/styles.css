@@ -753,6 +753,55 @@ code {
   gap: 16px;
 }
 
+.who-visuals-grid {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.who-visual-card {
+  margin: 0;
+  background: var(--midnight-card);
+  border: 1px solid var(--midnight-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.who-visual-card img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.who-visual-card.who-visual-diagram img {
+  object-fit: contain;
+  background: #16202e;
+  padding: 6px;
+}
+
+.who-visual-card figcaption {
+  padding: 12px 16px;
+  font-size: 0.82rem;
+  color: #b7c5d8;
+  border-top: 1px solid var(--midnight-border);
+  background: rgba(10, 14, 20, 0.35);
+}
+
+@media (max-width: 860px) {
+  .who-visuals-grid {
+    grid-template-columns: 1fr;
+  }
+  .who-visual-card img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+}
+
 .mosaic-card {
   background: var(--midnight-card);
   border: 1px solid var(--midnight-border);
@@ -1078,90 +1127,152 @@ code {
 }
 
 /* ============================================================
-   03 / Client & Partner Portfolio Wall
+   03 / Client & Partner Portfolio Wall (Cardless Official Logos + Hover Tooltips)
    ============================================================ */
 
-.client-wall {
+.logo-wall-hint {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  margin: -18px 0 24px;
+}
+
+.logo-wall {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.client-tile {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 18px 16px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: 6px;
-  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
-}
-
-.client-tile:hover {
-  border-color: var(--slate);
-  box-shadow: var(--shadow-sm);
-  transform: translateY(-1px);
-}
-
-.client-logo {
-  height: 28px;
-  display: inline-flex;
+  gap: 14px 20px;
   align-items: center;
-  justify-content: flex-start;
-  color: var(--slate);
-  margin-bottom: 4px;
-  opacity: 0.9;
-  transition: color 0.18s ease, opacity 0.18s ease;
 }
 
-.client-tile:hover .client-logo {
-  color: var(--accent);
-  opacity: 1;
-}
-
-.client-logo svg {
-  height: 24px;
-  width: auto;
-  max-width: 96px;
-  display: block;
-}
-
-.client-monogram {
-  display: inline-flex;
+.logo-item {
+  position: relative;
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  padding: 18px 14px;
+  min-height: 76px;
+  display: flex;
   align-items: center;
   justify-content: center;
-  height: 26px;
-  padding: 0 8px;
-  border-radius: 6px;
-  background: var(--slate-soft);
-  color: var(--slate);
-  font-size: 0.74rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
 
-.client-tile:hover .client-monogram {
-  background: var(--accent-soft);
-  color: var(--accent);
+[data-theme="dark"] .logo-item {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(255, 255, 255, 0.08);
 }
 
-.client-wordmark {
-  font-family: var(--font-display);
-  font-size: 0.98rem;
+.logo-item:hover,
+.logo-item:focus-visible {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  outline: none;
+  z-index: 20;
+}
+
+[data-theme="dark"] .logo-item:hover,
+[data-theme="dark"] .logo-item:focus-visible {
+  background: #ffffff;
+  border-color: var(--sand);
+}
+
+.logo-item img {
+  max-height: 36px;
+  max-width: 126px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: grayscale(1) opacity(0.76);
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.logo-item:hover img,
+.logo-item:focus-visible img {
+  filter: grayscale(0) opacity(1);
+  transform: scale(1.04);
+}
+
+.logo-tooltip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  transform: translateX(-50%) translateY(6px);
+  min-width: 200px;
+  max-width: 260px;
+  padding: 10px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--midnight);
+  color: #f6f2ea;
+  border: 1px solid var(--midnight-border);
+  box-shadow: var(--shadow-strong);
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+  z-index: 30;
+}
+
+.logo-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: var(--midnight);
+}
+
+.logo-item:hover .logo-tooltip,
+.logo-item:focus-visible .logo-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.logo-tooltip-name {
+  display: block;
+  font-size: 0.84rem;
   font-weight: 700;
-  color: var(--ink);
-  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 2px;
 }
 
-.client-sector {
-  font-family: var(--font-sans);
+.logo-tooltip-desc {
+  display: block;
   font-size: 0.76rem;
   line-height: 1.38;
-  color: var(--ink-muted);
+  color: #c5d0df;
+}
+
+@media (max-width: 1080px) {
+  .logo-wall {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .logo-wall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 12px;
+  }
+  .logo-item {
+    padding: 14px 10px;
+    min-height: 66px;
+  }
+  .logo-item img {
+    max-height: 30px;
+    max-width: 92px;
+  }
+}
+
+@media (max-width: 460px) {
+  .logo-wall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .delegation-strip {
